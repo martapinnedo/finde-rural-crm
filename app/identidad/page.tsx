@@ -1,95 +1,98 @@
 import Link from "next/link";
 import { db } from "@/lib/supabase";
+import { Card, PageHeader } from "@/app/components";
 
 export const dynamic = "force-dynamic";
 
-export default async function Identidad() {
+export default async function IdentityRule() {
   const supabase = db();
-  const [{ data: runs }, { data: byPass }, { data: reviews }, { data: q }] = await Promise.all([
-    supabase.from("resolution_run").select("counts, ran_at").order("run_id").limit(1),
+  const [{ data: byPass }, { data: reviews }, { data: q }] = await Promise.all([
     supabase.from("contact_source_link").select("match_pass"),
-    supabase.from("review_queue").select("review_id, contact_id, candidate_id, reason, status").order("review_id"),
+    supabase.from("review_queue").select("review_id, contact_id, candidate_id, status").order("review_id"),
     supabase.from("data_quality").select("*").single(),
   ]);
-  const c = (runs?.[0]?.counts ?? {}) as Record<string, number>;
-  const rowsPass = (n: number) => byPass?.filter((r) => r.match_pass === n).length ?? 0;
+  const rows = (n: number) => byPass?.filter((r) => r.match_pass === n).length ?? 0;
 
   const passes = [
-    ["1", "Email normalizado exacto", "Alta", "Se une automáticamente", `${rowsPass(1)} filas`],
-    ["2", "Sin email, móvil normalizado exacto", "Alta", "Se une automáticamente", `${rowsPass(2)} filas`],
-    ["3", "Mismo móvil, emails distintos", "Media", "Se fusiona y se marca para revisar", `${q?.contactos_fusionados_pasada3 ?? 0} fusiones`],
-    ["4", "Mismo nombre + misma ciudad, nada más en común", "Baja", "NO se fusiona: va a la cola de revisión", `${rowsPass(4)} filas`],
-    ["5", "Nada coincide", "—", "Contacto nuevo, y se cuenta", `${rowsPass(5)} filas`],
+    ["1", "Exact normalised email", "High", "Linked automatically", `${rows(1)} rows`, "bg-emerald-600"],
+    ["2", "No email, exact normalised mobile", "High", "Linked automatically", `${rows(2)} rows`, "bg-emerald-500"],
+    ["3", "Same mobile, different emails", "Medium", "Merged and flagged", `${q?.contactos_fusionados_pasada3 ?? 0} merges`, "bg-amber-500"],
+    ["4", "Same name + same city, nothing else in common", "Low", "NOT merged: review queue", `${rows(4)} rows`, "bg-sky-500"],
+    ["5", "Nothing matched", "—", "New contact, and counted", `${rows(5)} rows`, "bg-stone-400"],
   ];
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-semibold">Regla de identidad</h1>
-      <section className="max-w-3xl space-y-2 text-stone-700">
-        <p>
-          Cada persona tiene un <b>ID propio del CRM</b> (#1, #2…), que se crea la primera vez que aparece y no
-          cambia nunca. El email y el móvil sirven para <i>encontrar</i> a alguien, pero no son su identificador:
-          la gente cambia de email, comparte el de casa, o reserva por teléfono sin dar ninguno.
-        </p>
-        <p>
-          Antes de comparar, se normaliza: email en minúsculas y sin espacios; móvil solo con sus 9 dígitos (sin
-          +34 ni guiones); nombre sin tildes ni mayúsculas. Si un valor no se puede leer queda vacío: <b>nunca se
-          adivina</b>. Las filas originales no se tocan.
-        </p>
-        <p>Las pasadas van en orden, de la señal más fuerte a la más débil, y una fila resuelta no se vuelve a mirar:</p>
-      </section>
+      <PageHeader title="Identity rule">
+        Every person gets a <b>CRM ID</b> (#1, #2…) minted the first time they appear, and it never changes. Email and
+        mobile are used to <i>find</i> someone, never as their identifier: people change email, share the family
+        address, or book by phone without giving one.
+      </PageHeader>
 
-      <div className="overflow-x-auto rounded-lg border border-stone-200 bg-white">
-        <table className="w-full text-sm">
-          <thead className="bg-stone-100 text-left text-stone-600">
-            <tr><th className="px-3 py-2">Pasada</th><th className="px-3 py-2">Regla</th><th className="px-3 py-2">Confianza</th><th className="px-3 py-2">Qué hace</th><th className="px-3 py-2 text-right">Resultado</th></tr>
-          </thead>
-          <tbody>
-            {passes.map(([n, r, conf, a, res]) => (
-              <tr key={n} className="border-t border-stone-100">
-                <td className="px-3 py-2 font-semibold">{n}</td><td className="px-3 py-2">{r}</td><td className="px-3 py-2">{conf}</td>
-                <td className="px-3 py-2">{a}</td><td className="px-3 py-2 text-right font-medium">{res}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <Card title="Before comparing: normalisation">
+        <ul className="grid gap-2 text-sm text-stone-700 sm:grid-cols-2">
+          <li><b>Email</b> · trimmed and lower-cased; must look like name@domain.tld</li>
+          <li><b>Mobile</b> · digits only, +34 / 0034 removed, 9 digits starting with 6 or 7</li>
+          <li><b>Name</b> · no accents, lower case, single spaces; digits in it → unusable</li>
+          <li><b>Dates</b> · yyyy-mm-dd or dd/mm/yyyy, anything else → unusable</li>
+        </ul>
+        <p className="mt-3 text-sm text-stone-600">If a value cannot be read it becomes empty: <b>we never guess</b>. The source rows are never changed.</p>
+      </Card>
+
+      <Card title="Five passes, strongest signal first · a resolved row is never reconsidered">
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead className="border-b border-stone-200 text-left text-xs uppercase tracking-wide text-stone-500">
+              <tr><th className="py-2 pr-4">Pass</th><th className="pr-4">Rule</th><th className="pr-4">Confidence</th><th className="pr-4">Action</th><th className="text-right">Result</th></tr>
+            </thead>
+            <tbody className="divide-y divide-stone-100">
+              {passes.map(([n, r, conf, a, res, color]) => (
+                <tr key={n}>
+                  <td className="py-3 pr-4"><span className={`grid h-7 w-7 place-items-center rounded-full text-xs font-semibold text-white ${color}`}>{n}</span></td>
+                  <td className="pr-4 font-medium">{r}</td><td className="pr-4">{conf}</td>
+                  <td className="pr-4">{a}</td><td className="text-right font-semibold tabular-nums">{res}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Card>
 
       {q && (
-        <p className="max-w-3xl rounded-lg bg-emerald-50 p-4 text-emerald-900">
-          De <b>{q.total_filas_fuente}</b> filas de origen: <b>{rowsPass(1)}</b> se resolvieron por email,{" "}
-          <b>{rowsPass(2)}</b> por móvil, <b>{q.contactos_fusionados_pasada3}</b> contactos se fusionaron y marcaron,{" "}
-          <b>{rowsPass(4)}</b> quedaron en revisión y <b>{rowsPass(5)}</b> no coincidían con nadie. Resultado:{" "}
-          <b>{q.total_contactos}</b> personas distintas. Se crearon {c.pasada1_contactos_nuevos ?? "—"} contactos por email y{" "}
-          {(c.pasada5_contactos_nuevos ?? 0) + (c.pasada4_en_revision ?? 0)} sin email.
+        <p className="rounded-xl bg-emerald-50 p-5 leading-relaxed text-emerald-900 ring-1 ring-emerald-600/20">
+          Of <b>{q.total_filas_fuente}</b> source rows, <b>{rows(1)}</b> resolved on email, <b>{rows(2)}</b> on mobile,{" "}
+          <b>{q.contactos_fusionados_pasada3}</b> contacts were merged and flagged, <b>{rows(4)}</b> were queued for review and{" "}
+          <b>{rows(5)}</b> matched nothing. Result: <b>{q.total_contactos} distinct people</b>.
         </p>
       )}
 
-      <section className="max-w-3xl space-y-2 text-sm text-stone-700">
-        <h2 className="text-lg font-semibold text-stone-900">Por qué la pasada 4 no fusiona</h2>
-        <p>
-          Dos &quot;Lucía García&quot; de Madrid pueden ser dos personas distintas. Fusionar por nombre destruye datos
-          y mezcla historiales y consentimientos. Por eso esos casos los decide una persona.
-        </p>
-        <h2 className="text-lg font-semibold text-stone-900">Cómo se deshace una fusión</h2>
-        <p>
-          El contacto que &quot;pierde&quot; no se borra: queda con <code>merged_into</code> apuntando al superviviente, y
-          cada fila de origen conserva en la tabla de enlace la regla y la confianza con que se unió.
-        </p>
-      </section>
+      <div className="grid gap-4 md:grid-cols-2">
+        <Card title="Why pass 4 does not merge">
+          <p className="text-sm leading-relaxed text-stone-700">
+            Two &quot;Lucía García&quot; from Madrid can be two different people. Merging on names destroys data and mixes
+            booking histories and consent. Those cases are decided by a person.
+          </p>
+        </Card>
+        <Card title="How a merge is undone">
+          <p className="text-sm leading-relaxed text-stone-700">
+            The losing contact is never deleted: it keeps <code className="rounded bg-stone-100 px-1">merged_into</code> pointing at
+            the survivor, and every source row keeps, in the link table, the rule and score that linked it.
+          </p>
+        </Card>
+      </div>
 
-      <section>
-        <h2 className="mb-2 text-lg font-semibold">Cola de revisión ({reviews?.length ?? 0})</h2>
-        <ul className="space-y-1 text-sm">
+      <Card title={`Review queue (${reviews?.length ?? 0})`}>
+        <ul className="grid gap-2 text-sm sm:grid-cols-2">
           {reviews?.map((r) => (
-            <li key={r.review_id}>
-              <Link className="text-emerald-800 underline" href={`/contactos/${r.contact_id}`}>#{r.contact_id}</Link> ↔{" "}
-              <Link className="text-emerald-800 underline" href={`/contactos/${r.candidate_id}`}>#{r.candidate_id}</Link>{" "}
-              · {r.reason} · <i>{r.status}</i>
+            <li key={r.review_id} className="flex items-center gap-2">
+              <Link className="font-mono text-emerald-700 hover:underline" href={`/contactos/${r.contact_id}`}>#{r.contact_id}</Link>
+              <span className="text-stone-400">↔</span>
+              <Link className="font-mono text-emerald-700 hover:underline" href={`/contactos/${r.candidate_id}`}>#{r.candidate_id}</Link>
+              <span className="text-stone-500">same name and city · {r.status === "pendiente" ? "pending" : r.status}</span>
             </li>
           ))}
         </ul>
-      </section>
+      </Card>
     </div>
   );
 }

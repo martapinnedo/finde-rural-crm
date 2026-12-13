@@ -1,26 +1,36 @@
 import { createClient } from "@supabase/supabase-js";
 
-// Solo se usa en codigo de servidor (Server Components, Server Actions, Route Handlers).
-// La service role key NUNCA llega al navegador: no lleva el prefijo NEXT_PUBLIC_.
+// Server-only: used in Server Components, Server Actions and Route Handlers.
+// The service role key never reaches the browser (no NEXT_PUBLIC_ prefix).
 export function db() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) {
-    throw new Error(
-      "Faltan NEXT_PUBLIC_SUPABASE_URL o SUPABASE_SERVICE_ROLE_KEY en las variables de entorno",
-    );
+    throw new Error("Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY");
   }
   return createClient(url, key, { auth: { persistSession: false } });
 }
 
 export const eur = (n: number | null | undefined) =>
-  n == null ? "—" : Number(n).toLocaleString("es-ES", { style: "currency", currency: "EUR" });
+  n == null ? "—" : Number(n).toLocaleString("en-GB", { style: "currency", currency: "EUR" });
 
-export const fecha = (d: string | null | undefined) =>
-  d ? new Date(d).toLocaleDateString("es-ES", { day: "2-digit", month: "short", year: "numeric" }) : "—";
+export const date = (d: string | null | undefined) =>
+  d ? new Date(d).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" }) : "—";
 
-export const pct = (n: number, total: number) =>
-  total ? `${((n / total) * 100).toFixed(1).replace(".", ",")} %` : "—";
+export const pct = (n: number, total: number) => (total ? `${((n / total) * 100).toFixed(1)}%` : "—");
+
+export const stageLabel: Record<string, string> = {
+  prospecto: "Prospect",
+  cliente: "Customer",
+  repetidor: "Repeat",
+  dormido: "Lapsed",
+};
+
+export const sourceLabel: Record<string, string> = {
+  web: "Web booking",
+  telefono: "Phone / WhatsApp",
+  newsletter: "Newsletter",
+};
 
 export type Criteria = {
   lifecycle?: string[];

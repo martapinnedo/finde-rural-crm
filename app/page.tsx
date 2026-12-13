@@ -1,55 +1,57 @@
 import Link from "next/link";
-import { db } from "@/lib/supabase";
+import { db, pct } from "@/lib/supabase";
 
 export const dynamic = "force-dynamic";
 
 export default async function Home() {
-  const supabase = db();
-  const [{ data: q }, { data: runs }] = await Promise.all([
-    supabase.from("data_quality").select("*").single(),
-    supabase.from("resolution_run").select("counts, ran_at").order("run_id").limit(1),
-  ]);
-  const first = runs?.[0]?.counts as Record<string, number> | undefined;
+  const { data: q } = await db().from("data_quality").select("*").single();
 
   return (
-    <div className="space-y-8">
-      <section className="space-y-3">
-        <h1 className="text-3xl font-semibold">Finde Rural</h1>
-        <p className="max-w-3xl text-stone-700">
-          Finde Rural es una pequeña agencia que organiza escapadas de fin de semana a casas rurales y a la
-          sierra. Sus clientes repiten varias veces al año, pero llegan por tres caminos que no se hablan entre
-          sí: reservas en la web, reservas por WhatsApp o teléfono y la newsletter de &quot;avísame de nuevas
-          casas&quot;. Hoy la misma persona puede aparecer tres veces con datos distintos, así que la agencia no
-          sabe cuántos clientes tiene de verdad, quiénes son los fieles ni a quién puede escribir legalmente. Sin
-          una única fuente de verdad no puede avisar a quien siempre va a la sierra cuando sale una casa nueva
-          allí, ni recuperar a quien hizo una escapada y no volvió.
+    <div className="space-y-10">
+      <section className="overflow-hidden rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-950 px-8 py-10 text-white shadow-sm">
+        <p className="text-sm font-medium uppercase tracking-widest text-emerald-200">Weekend getaways · rural cottages</p>
+        <h1 className="mt-2 text-4xl font-semibold tracking-tight">Finde Rural</h1>
+        <p className="mt-4 max-w-3xl leading-relaxed text-emerald-50/90">
+          Finde Rural is a small agency that books weekend getaways to rural cottages in the mountains around central
+          Spain. Its customers come back several times a year, but they arrive through three channels that do not talk
+          to each other: web bookings, bookings by phone or WhatsApp, and a &quot;tell me about new cottages&quot;
+          newsletter. The same person can appear three times with different details, so the agency does not know how
+          many customers it really has, who its loyal ones are, or who it is legally allowed to email. Without a single
+          source of truth it cannot tell the people who always go to the mountains that a new cottage has opened there,
+          or win back someone who took one trip and never returned.
         </p>
       </section>
 
-      {q && first && (
-        <section className="rounded-lg border border-stone-200 bg-white p-5">
-          <h2 className="mb-2 font-semibold">Lo que el CRM encontró el primer día</h2>
-          <p className="text-stone-700">
-            Las tres fuentes traían <b>{q.total_filas_fuente}</b> filas. Detrás hay <b>{q.total_contactos}</b>{" "}
-            personas distintas. De ellas solo <b>{q.con_consentimiento}</b> nos han dado permiso para escribirles
-            por email.
-          </p>
+      {q && (
+        <section className="grid gap-4 sm:grid-cols-3">
+          <Stat value={q.total_filas_fuente} label="rows across the three sources" />
+          <Stat value={q.total_contactos} label="real people behind them" accent />
+          <Stat value={q.con_consentimiento} label={`can legally be emailed (${pct(q.con_consentimiento, q.total_contactos)})`} />
         </section>
       )}
 
       <section className="grid gap-4 sm:grid-cols-2">
         {[
-          ["/contactos", "Contactos", "Cada persona con su ID propio, su ciclo de vida y su consentimiento."],
-          ["/identidad", "Regla de identidad", "Cómo decidimos que dos filas son la misma persona, con los recuentos."],
-          ["/segmentos", "Segmentos", "Audiencias como reglas vivas, con recuento al momento y exportación."],
-          ["/calidad", "Calidad de datos", "Seis números que dicen cuánto vale de verdad esta base."],
+          ["/contactos", "Contacts", "Every person with their own CRM ID, lifecycle stage and consent."],
+          ["/identidad", "Identity rule", "How we decide two rows are the same person, with counts per pass."],
+          ["/segmentos", "Segments", "Audiences as live rules, with an instant count and a minimal export."],
+          ["/calidad", "Data quality", "Six numbers that say what this customer base is really worth."],
         ].map(([href, t, d]) => (
-          <Link key={href} href={href} className="rounded-lg border border-stone-200 bg-white p-5 hover:border-emerald-600">
-            <div className="font-semibold text-emerald-800">{t} →</div>
-            <div className="text-sm text-stone-600">{d}</div>
+          <Link key={href} href={href} className="group rounded-xl border border-stone-200 bg-white p-5 shadow-sm transition hover:border-emerald-600 hover:shadow">
+            <div className="font-semibold text-stone-900 group-hover:text-emerald-800">{t} →</div>
+            <div className="mt-1 text-sm text-stone-600">{d}</div>
           </Link>
         ))}
       </section>
+    </div>
+  );
+}
+
+function Stat({ value, label, accent }: { value: number; label: string; accent?: boolean }) {
+  return (
+    <div className={`rounded-xl border p-5 shadow-sm ${accent ? "border-emerald-600 bg-emerald-50" : "border-stone-200 bg-white"}`}>
+      <div className={`text-4xl font-semibold tabular-nums ${accent ? "text-emerald-800" : "text-stone-900"}`}>{value}</div>
+      <div className="mt-1 text-sm text-stone-600">{label}</div>
     </div>
   );
 }

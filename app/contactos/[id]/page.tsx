@@ -1,13 +1,16 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { db, eur, fecha } from "@/lib/supabase";
-import { ConsentBadge, StageBadge, methodLabel } from "@/app/components";
+import { db, eur, date, sourceLabel } from "@/lib/supabase";
+import { Card, ConsentBadge, StageBadge, methodLabel } from "@/app/components";
 
 export const dynamic = "force-dynamic";
 
-type Link_ = { contact_id: number; source_name: string; source_row_id: number; source_record: string; match_pass: number; match_method: string; match_score: number };
+type SourceLink = { contact_id: number; source_name: string; source_row_id: number; source_record: string; match_pass: number; match_method: string; match_score: number };
 
-export default async function Contacto({ params }: { params: Promise<{ id: string }> }) {
+const typeLabel: Record<string, string> = { reserva: "Booking", alta_newsletter: "Newsletter sign-up", baja_newsletter: "Newsletter unsubscribe" };
+
+export default async function ContactPage({ params }: { params: Promise<{ id: string }> }) {
   const { id: raw } = await params;
   const id = Number(raw);
   if (!Number.isInteger(id)) notFound();
@@ -15,8 +18,8 @@ export default async function Contacto({ params }: { params: Promise<{ id: strin
 
   const { data: contact } = await supabase.from("contact").select("*").eq("contact_id", id).maybeSingle();
   if (!contact) notFound();
-  // Un ID "muerto" (fusionado) sigue funcionando: lleva al superviviente.
-  if (contact.merged_into) redirect(`/contactos/${contact.merged_into}?desde=${id}`);
+  // A "dead" (merged) ID still resolves: it redirects to the survivor.
+  if (contact.merged_into) redirect(`/contactos/${contact.merged_into}?from=${id}`);
 
   const { data: merged } = await supabase.from("contact").select("contact_id, email_norm, merged_at, merge_method").eq("merged_into", id);
   const ids = [id, ...(merged ?? []).map((m) => m.contact_id)];
@@ -31,100 +34,107 @@ export default async function Contacto({ params }: { params: Promise<{ id: strin
   const byTable = { web: "source_web", telefono: "source_telefono", newsletter: "source_newsletter" } as const;
   const rawRows: Record<string, Record<string, string>> = {};
   for (const [src, table] of Object.entries(byTable)) {
-    const rids = (links as Link_[] | null)?.filter((l) => l.source_name === src).map((l) => l.source_row_id) ?? [];
+    const rids = (links as SourceLink[] | null)?.filter((l) => l.source_name === src).map((l) => l.source_row_id) ?? [];
     if (!rids.length) continue;
     const { data } = await supabase.from(table).select("*").in("raw_id", rids);
     data?.forEach((r) => (rawRows[`${src}:${r.raw_id}`] = r));
   }
   const rawSummary = (src: string, r?: Record<string, string>) => {
     if (!r) return "";
-    if (src === "web") return `${r.nombre} · ${r.email || "(sin email)"} · ${r.telefono}`;
-    if (src === "telefono") return `${r.nombre_cliente} · ${r.movil || "(sin móvil)"} · ${r.ciudad}`;
-    return `${r.email} · ${r.estado}`;
+    if (src === "web") return `${r.nombre} · ${r.email || "(no email)"} · ${r.telefono}`;
+    if (src === "telefono") return `${r.nombre_cliente} · ${r.movil || "(no mobile)"} · ${r.ciudad}`;
+    return `${r.email} · ${r.estado === "baja" ? "unsubscribed" : "subscribed"}`;
   };
 
   const p = profile!;
+  const facts: [string, React.ReactNode][] = [
+    ["Bookings", p.num_reservas],
+    ["Total spend", eur(p.gasto_total)],
+    ["First booking", date(p.primera_reserva)],
+    ["Last booking", <>{date(p.ultima_reserva)}{p.dias_desde_ultima_reserva != null && <span className="text-stone-500"> · {p.dias_desde_ultima_reserva} days ago</span>}</>],
+    ["Favourite area", p.zona_favorita ?? "—"],
+    ["First came through", sourceLabel[p.fuente_origen] ?? "—"],
+  ];
+
   return (
     <div className="space-y-6">
-      <Link href="/contactos" className="text-sm text-emerald-800 underline">← Contactos</Link>
+      <Link href="/contactos" className="text-sm text-emerald-700 hover:underline">← All contacts</Link>
       <div className="flex flex-wrap items-center gap-3">
-        <h1 className="text-2xl font-semibold">{contact.nombre ?? "Sin nombre"}</h1>
-        <span className="rounded bg-stone-200 px-2 py-0.5 font-mono text-xs">ID CRM #{id}</span>
+        <h1 className="text-3xl font-semibold tracking-tight">{contact.nombre ?? "No name"}</h1>
+        <span className="rounded-md bg-stone-900 px-2 py-1 font-mono text-xs text-white">CRM ID #{id}</span>
         <StageBadge stage={contact.lifecycle_stage} />
         <ConsentBadge ok={contact.consent_email} />
       </div>
 
       <div className="grid gap-4 md:grid-cols-2">
-        <section className="rounded-lg border border-stone-200 bg-white p-4">
-          <h2 className="mb-2 font-semibold">Datos de la persona</h2>
-          <dl className="grid grid-cols-[10rem_1fr] gap-y-1 text-sm">
+        <Card title="Who they are">
+          <dl className="grid grid-cols-[9rem_1fr] gap-y-2 text-sm">
             <dt className="text-stone-500">Email</dt><dd>{contact.email_norm ?? "—"}</dd>
-            <dt className="text-stone-500">Móvil</dt><dd>{contact.phone_norm ?? "—"}</dd>
-            <dt className="text-stone-500">Ciudad</dt><dd>{contact.ciudad ?? "—"}</dd>
-            <dt className="text-stone-500">Consentimiento</dt>
-            <dd>{contact.consent_email ? `Sí, desde ${fecha(contact.consent_date)} (${contact.consent_source})` : contact.consent_source ? `No: se dio de baja el ${fecha(contact.consent_date)}` : "Nunca lo dio"}</dd>
+            <dt className="text-stone-500">Mobile</dt><dd className="tabular-nums">{contact.phone_norm ?? "—"}</dd>
+            <dt className="text-stone-500">City</dt><dd>{contact.ciudad ?? "—"}</dd>
+            <dt className="text-stone-500">Consent</dt>
+            <dd>{contact.consent_email ? `Yes, since ${date(contact.consent_date)} (${sourceLabel[contact.consent_source] ?? contact.consent_source})` : contact.consent_source ? `No: unsubscribed on ${date(contact.consent_date)}` : "Never given"}</dd>
           </dl>
-        </section>
-        <section className="rounded-lg border border-stone-200 bg-white p-4">
-          <h2 className="mb-2 font-semibold">Atributos calculados <span className="text-xs font-normal text-stone-500">(nunca se escriben a mano)</span></h2>
-          <dl className="grid grid-cols-[10rem_1fr] gap-y-1 text-sm">
-            <dt className="text-stone-500">Reservas</dt><dd>{p.num_reservas}</dd>
-            <dt className="text-stone-500">Gasto total</dt><dd>{eur(p.gasto_total)}</dd>
-            <dt className="text-stone-500">Primera reserva</dt><dd>{fecha(p.primera_reserva)}</dd>
-            <dt className="text-stone-500">Última reserva</dt><dd>{fecha(p.ultima_reserva)}{p.dias_desde_ultima_reserva != null && ` (hace ${p.dias_desde_ultima_reserva} días)`}</dd>
-            <dt className="text-stone-500">Zona favorita</dt><dd>{p.zona_favorita ?? "—"}</dd>
-            <dt className="text-stone-500">Llegó por</dt><dd>{p.fuente_origen}</dd>
+        </Card>
+        <Card title={<>Derived attributes <span className="normal-case tracking-normal font-normal text-stone-400">· computed, never typed in</span></>}>
+          <dl className="grid grid-cols-[9rem_1fr] gap-y-2 text-sm">
+            {facts.map(([k, v]) => (<Fragment key={k}><dt className="text-stone-500">{k}</dt><dd className="tabular-nums">{v}</dd></Fragment>))}
           </dl>
-        </section>
+        </Card>
       </div>
 
-      <section className="rounded-lg border border-stone-200 bg-white p-4">
-        <h2 className="mb-1 font-semibold">Filas de origen unidas en esta persona</h2>
-        <p className="mb-3 text-sm text-stone-600">Cada fila tal como llegó y la regla que decidió que es esta persona.</p>
+      <Card title="Source rows resolved into this person">
+        <p className="-mt-2 mb-3 text-sm text-stone-600">Each row exactly as it arrived, and the rule that decided it is this person.</p>
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
-            <thead className="text-left text-stone-500"><tr><th className="py-1 pr-3">Fuente</th><th className="pr-3">ID en la fuente</th><th className="pr-3">Lo que llegó</th><th className="pr-3">Regla</th><th className="pr-3">Confianza</th><th>Contacto original</th></tr></thead>
-            <tbody>
-              {(links as Link_[] | null)?.map((l) => (
-                <tr key={`${l.source_name}-${l.source_row_id}`} className="border-t border-stone-100">
-                  <td className="py-1 pr-3">{l.source_name}</td>
-                  <td className="pr-3 font-mono text-xs">{l.source_record}</td>
-                  <td className="pr-3 text-stone-700">{rawSummary(l.source_name, rawRows[`${l.source_name}:${l.source_row_id}`])}</td>
-                  <td className="pr-3">{methodLabel[l.match_method] ?? l.match_method}</td>
-                  <td className="pr-3">{l.match_score}</td>
-                  <td className="font-mono text-xs">#{l.contact_id}{l.contact_id !== id && " (fusionado)"}</td>
+            <thead className="border-b border-stone-200 text-left text-xs uppercase tracking-wide text-stone-500">
+              <tr><th className="py-2 pr-4">Source</th><th className="pr-4">Source ID</th><th className="pr-4">What arrived</th><th className="pr-4">Rule</th><th className="pr-4">Score</th><th>Original contact</th></tr>
+            </thead>
+            <tbody className="divide-y divide-stone-100">
+              {(links as SourceLink[] | null)?.map((l) => (
+                <tr key={`${l.source_name}-${l.source_row_id}`}>
+                  <td className="py-2 pr-4 font-medium">{sourceLabel[l.source_name]}</td>
+                  <td className="pr-4 font-mono text-xs">{l.source_record}</td>
+                  <td className="pr-4 font-mono text-xs text-stone-600">{rawSummary(l.source_name, rawRows[`${l.source_name}:${l.source_row_id}`])}</td>
+                  <td className="pr-4">{methodLabel[l.match_method] ?? l.match_method}</td>
+                  <td className="pr-4 tabular-nums">{l.match_score}</td>
+                  <td className="font-mono text-xs">#{l.contact_id}{l.contact_id !== id && " (merged)"}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
         {!!merged?.length && (
-          <p className="mt-3 rounded bg-amber-50 p-2 text-sm text-amber-900">
-            ⚠ Fusión marcada (pasada 3): {merged.map((m) => `#${m.contact_id} (${m.email_norm})`).join(", ")} tenía el mismo móvil y otro email. El ID antiguo no se borra: apunta a este contacto, y la fusión se puede deshacer.
+          <p className="mt-4 rounded-lg bg-amber-50 p-3 text-sm text-amber-900 ring-1 ring-amber-600/20">
+            ⚠ Flagged merge (pass 3): {merged.map((m) => `#${m.contact_id} (${m.email_norm})`).join(", ")} had the same mobile and a different email. The old ID is not deleted: it points to this contact, so the merge can be undone.
           </p>
         )}
         {!!reviews?.length && (
-          <p className="mt-3 rounded bg-sky-50 p-2 text-sm text-sky-900">
-            🔎 En revisión (pasada 4): mismo nombre y ciudad que {reviews.map((r) => { const other = r.contact_id === id ? r.candidate_id : r.contact_id; return <Link key={r.review_id} href={`/contactos/${other}`} className="underline mr-1">#{other}</Link>; })} pero sin email ni móvil en común. No se fusiona automáticamente.
+          <p className="mt-4 rounded-lg bg-sky-50 p-3 text-sm text-sky-900 ring-1 ring-sky-600/20">
+            🔎 In review (pass 4): same name and city as{" "}
+            {reviews.map((r) => { const other = r.contact_id === id ? r.candidate_id : r.contact_id; return <Link key={r.review_id} href={`/contactos/${other}`} className="mr-1 font-medium underline">#{other}</Link>; })}
+            but no email or mobile in common. Not merged automatically: a person decides.
           </p>
         )}
-      </section>
+      </Card>
 
-      <section className="rounded-lg border border-stone-200 bg-white p-4">
-        <h2 className="mb-3 font-semibold">Historial (todas las fuentes, lo más reciente primero)</h2>
-        <ol className="space-y-2 text-sm">
+      <Card title="Timeline · all sources, newest first">
+        <ol className="relative space-y-3 border-l-2 border-emerald-100 pl-5 text-sm">
           {interactions?.map((i) => (
-            <li key={i.interaction_id} className="flex flex-wrap gap-x-3 border-l-2 border-emerald-600 pl-3">
-              <span className="w-28 text-stone-500">{fecha(i.occurred_at)}</span>
-              <span className="font-medium">{i.type === "reserva" ? "Reserva" : i.type === "alta_newsletter" ? "Alta en newsletter" : "Baja de newsletter"}</span>
-              <span className="text-stone-500">vía {i.channel}</span>
-              {i.zona && <span>{i.casa_codigo ? `${i.casa_codigo} · ` : ""}{i.zona}</span>}
-              {i.noches && <span>{i.noches} noches, {i.personas} pers.</span>}
-              {i.amount_eur != null && <span className="font-medium">{eur(i.amount_eur)}</span>}
+            <li key={i.interaction_id} className="relative">
+              <span className={`absolute -left-[27px] top-1 h-3 w-3 rounded-full ring-4 ring-white ${i.type === "reserva" ? "bg-emerald-600" : i.type === "alta_newsletter" ? "bg-sky-500" : "bg-rose-500"}`} />
+              <div className="flex flex-wrap items-baseline gap-x-3">
+                <span className="w-28 text-stone-500 tabular-nums">{date(i.occurred_at)}</span>
+                <span className="font-medium">{typeLabel[i.type] ?? i.type}</span>
+                <span className="text-xs text-stone-500">via {sourceLabel[i.source_name] ?? i.channel}</span>
+                {i.zona && <span className="text-stone-700">{i.casa_codigo ? `${i.casa_codigo} · ` : ""}{i.zona}</span>}
+                {i.noches && <span className="text-stone-500">{i.noches} night{i.noches > 1 ? "s" : ""}, {i.personas} guests</span>}
+                {i.amount_eur != null && <span className="font-semibold tabular-nums">{eur(i.amount_eur)}</span>}
+              </div>
             </li>
           ))}
         </ol>
-      </section>
+      </Card>
     </div>
   );
 }

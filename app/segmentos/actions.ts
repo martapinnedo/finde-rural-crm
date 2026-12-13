@@ -5,7 +5,7 @@ import { db, type Criteria } from "@/lib/supabase";
 
 type Row = { contact_id: number; nombre: string | null; zona_favorita: string | null; num_reservas: number; gasto_total: number; ultima_reserva: string | null; lifecycle_stage: string };
 
-// Recuento en vivo + muestra. El filtro de consentimiento esta dentro de la funcion SQL, no aqui.
+// Live count + sample. The consent filter lives inside the SQL function, not here.
 export async function previewSegment(criteria: Criteria) {
   const supabase = db();
   const [{ data: count, error }, { data: sample }] = await Promise.all([
@@ -16,12 +16,12 @@ export async function previewSegment(criteria: Criteria) {
   return { count: Number(count ?? 0), sample: (Array.isArray(sample) ? sample : []) as Row[] };
 }
 
-// Guardar un segmento guarda la REGLA, no la lista de personas.
+// Saving a segment saves the RULE, not the list of people.
 export async function saveSegment(formData: FormData) {
   const name = String(formData.get("name") ?? "").trim();
   const description = String(formData.get("description") ?? "").trim();
   const criteria = JSON.parse(String(formData.get("criteria") ?? "{}"));
-  if (!name) throw new Error("El segmento necesita un nombre");
+  if (!name) throw new Error("The segment needs a name");
   const { data, error } = await db().from("segment").insert({ name, description, criteria }).select("segment_id").single();
   if (error) throw new Error(error.message);
   redirect(`/segmentos?id=${data.segment_id}`);

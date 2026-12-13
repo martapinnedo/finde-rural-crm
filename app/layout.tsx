@@ -4,29 +4,29 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Finde Rural · CRM",
-  description: "CRM de Finde Rural, escapadas de fin de semana a casas rurales. Datos inventados.",
+  description: "CRM for Finde Rural, weekend getaways to rural cottages. All data is fictional.",
 };
 
 const nav = [
-  ["/", "Inicio"],
-  ["/contactos", "Contactos"],
-  ["/identidad", "Regla de identidad"],
-  ["/segmentos", "Segmentos"],
-  ["/calidad", "Calidad de datos"],
+  ["/contactos", "Contacts"],
+  ["/identidad", "Identity rule"],
+  ["/segmentos", "Segments"],
+  ["/calidad", "Data quality"],
 ];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
+    <html lang="en">
       <body className="min-h-screen bg-stone-50 text-stone-900 antialiased">
-        <header className="border-b border-stone-200 bg-white">
-          <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
-            <Link href="/" className="font-semibold text-emerald-800">
-              🌲 Finde Rural · CRM
+        <header className="sticky top-0 z-10 border-b border-stone-200 bg-white/90 backdrop-blur">
+          <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-8 gap-y-2 px-4 py-3">
+            <Link href="/" className="flex items-center gap-2 font-semibold text-stone-900">
+              <span className="grid h-8 w-8 place-items-center rounded-lg bg-emerald-700 text-white">⛰</span>
+              Finde Rural <span className="font-normal text-stone-400">CRM</span>
             </Link>
-            <nav className="flex flex-wrap gap-4 text-sm">
+            <nav className="flex flex-wrap gap-1 text-sm">
               {nav.map(([href, label]) => (
-                <Link key={href} href={href} className="text-stone-600 hover:text-emerald-800">
+                <Link key={href} href={href} className="rounded-md px-3 py-1.5 text-stone-600 hover:bg-stone-100 hover:text-stone-900">
                   {label}
                 </Link>
               ))}
@@ -34,8 +34,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </header>
         <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
-        <footer className="mx-auto max-w-6xl px-4 pb-8 text-xs text-stone-500">
-          Proyecto individual de clase. Todos los datos son inventados.
+        <footer className="mx-auto max-w-6xl border-t border-stone-200 px-4 py-6 text-xs text-stone-500">
+          Individual course project · All names, emails and phone numbers are fictional.
         </footer>
       </body>
     </html>
