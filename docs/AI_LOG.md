@@ -17,10 +17,10 @@
 
 ## 3. What I wrote or fixed myself
 - I chose the business and decided what a customer is: the person who books, not the other guests.
-- I set up Supabase and Vercel myself, loaded the data and connected them, I signed up myself.
+- I created the Supabase and Vercel accounts myself, loaded the data and connected them.
 - When the live site failed, I checked Supabase, saw the 406 contacts were there, and ran the permission fix that made it work.
 - I tested the site on my phone and checked that the exported CSV had exactly 126 rows, the same number shown on screen.
-- I noticed some names appear in capitals ("RUBEN", "MARIA") because the most recent source is the phone log. I decided to leave it: the CRM should not silently "correct" data
+- I noticed some names appear in capitals ("RUBEN", "MARIA") because the most recent source is the phone log. I decided to leave it: the CRM should not silently "correct" data.
 
 ## 4. One thing I now understand that I did not before
 I now understand why the email cannot be the customer ID. People change it, couples share it, and our phone bookings do not have one at all. The CRM needs its own ID, and the email is only a way to find someone. I also understand why matching people by name alone is dangerous: two "Lucía García" from Madrid can be two different people.
