@@ -1,0 +1,472 @@
+reserva_id,nombre,email,telefono,ciudad,casa_codigo,fecha_reserva,fecha_llegada,noches,personas,importe_eur,acepta_comunicaciones
+W-10376,Nerea Rodríguez Núñez,nerea.rodriguez@example.net,+34 639 439 491,Segovia,VER-02,2025-04-30,2025-05-05,2,6,323.32,no
+W-10398,Irene Alonso Vázquez,irene.alonso63@example.org,+34 693 529 750,Getafe,PIC-02,2025-09-29,2025-10-15,1,2,108.95,no
+W-10411,Rubén Medina Gil,RUBEN.MEDINA55@EXAMPLE.NET,638 64 82 37,Alcalá de Henares,GUA-02,2025-09-12,2025-10-06,2,2,228.82,si
+W-10305,  Rubén  Castro Martínez,RUBEN.CASTRO@EXAMPLE.ORG,603613873,Valladolid,GUA-02,2024-05-20,2024-06-11,2,4,231.77,si
+W-10195,Manuel Morales Rodríguez,MANUEL.MORALES@EXAMPLE.NET,679299239,Alcalá de Henares,PIC-02,2024-06-29,2024-08-06,1,6,183.95,no
+W-10324,Nerea Sánchez Torres,NEREA.SANCHEZ55@EXAMPLE.NET,+34 677 333 743,Getafe,PIC-02,2023-09-07,2023-09-26,2,2,214.64,no
+W-10325,Nerea Sánchez Torres,  nerea.sanchez55@example.net ,677 33 37 43,Getafe,PIC-02,2024-03-16,2024-04-12,2,4,299.93,no
+W-10197,Daniel Morales Torres,daniel.morales13@example.org,0034648506635,Alcalá de Henares,CAZ-01,2026-03-19,2026-03-31,3,6,462.78,si
+W-10024,Lucas Ruiz Álvarez,  lucas.ruiz@example.net ,0034676472587,Valladolid,VER-01,2025-12-07,2025-12-20,2,2,215.30,no
+W-10089,Álvaro Romero Domínguez,alvaro.romero@example.net,0034621283576,Valladolid,GUA-02,2024-03-26,2024-04-30,1,2,102.83,no
+W-10154,Paula Sánchez López,PAULA.SANCHEZ48@EXAMPLE.COM,660278046,Salamanca,VER-01,2024-03-13,2024-03-22,2,4,284.58,si
+W-10248,Carla Jiménez Molina,Carla.jimenez12@example.net,+34 638 312 947,Madrid,RIA-01,2025-06-01,2025-07-07,2,2,190.49,no
+W-10239,  Pablo  Núñez Martín,Pablo.nunez90@example.net,684427820,Salamanca,PIC-02,2023-08-11,2023-09-12,3,2,320.95,si
+W-10151,Mateo Núñez Castro,mateo.nunez14@example.com,619 88 90 42,Valladolid,VER-02,2025-06-27,2025-07-30,3,2,339.90,si
+W-10348,Iván Garrido Iglesias,IVAN.GARRIDO97@EXAMPLE.COM,+34 652 225 043,Getafe,GRE-01,2024-05-12,2024-05-19,2,4,288.05,no
+W-10031,Daniela Díaz Moreno,DANIELA.DIAZ21@EXAMPLE.NET,617-56-82-05,Madrid,GUA-01,2024-08-23,2024-09-09,2,4,288.83,no
+W-10439,Mateo Sanz Serrano,mateo.sanzx93@example.org,+34 603 074 899,Salamanca,RIA-01,2023-10-14,2023-10-29,2,2,188.16,si
+W-10208,Mateo Serrano Hernández,mateo.serrano13@example.net,678 27 60 82,Ávila,VER-01,2024-10-23,2024-11-07,1,2,97.97,no
+W-10313,María Romero,,+34 604 172 614,Madrid,RIA-02,2025-11-06,2025-12-10,3,2,303.06,no
+W-10025,  Lucas  Ruiz Álvarez,lucas.ruiz@example.net,676-47-25-87,Valladolid,GRE-02,2024-03-18,2024-04-09,2,4,314.60,no
+W-10286,Noa Gómez Blanco,noa.gomez16@example.net,0034674514351,Madrid,RIA-02,2024-08-14,2024-09-23,1,4,128.38,si
+W-10213,David López Morales,david.lopez44@example.com,612433516,Madrid,GRE-02,2025-08-16,2025-09-06,2,2,170.64,no
+W-10384,María Hernández Gutiérrez,maria.hernandez61@example.com,0034676415249,Madrid,RIA-02,2024-08-01,2024-09-10,2,4,252.40,no
+W-10085,Emma Navarro,EMMA.NAVARRO91@EXAMPLE.ORG,680 70 01 59,Guadalajara,VER-01,2023-09-15,2023-09-29,2,2,170.42,si
+W-10199,Diego Martín Navarro,DIEGO.MARTIN@EXAMPLE.ORG,673-48-12-41,Salamanca,RIA-02,2024-09-24,2024-10-23,2,2,196.25,si
+W-10444,Óscar Castro,OSCAR.CASTRO@EXAMPLE.ORG,640 14 86 12,Madrid,CAZ-01,2025-12-02,2025-12-26,1,4,157.54,si
+W-10260,Martín Alonso Álvarez,martin.alonso@example.com,+34 661 515 753,Getafe,VER-02,2024-05-10,2024-06-05,3,4,456.50,si
+W-10128,  Noa  Vázquez Rodríguez,Noa.vazquez@example.org,611136179,Segovia,PIC-02,2023-08-07,2023-08-24,3,2,291.12,si
+W-10410,  Rubén  Medina Gil,RUBEN.MEDINA55@EXAMPLE.NET,638-64-82-37,Alcalá de Henares,GUA-01,2025-08-02,2025-09-08,1,4,149.29,si
+W-10157,Emma Romero Iglesias,EMMA.ROMERO62@EXAMPLE.NET,0034629601796,Segovia,GUA-03,2024-02-18,2024-03-03,2,4,267.99,si
+W-10210,  Elena  Gómez,Elena.gomez@example.org,0034665501351,Getafe,PIC-02,2026-01-09,2026-02-15,2,6,337.16,no
+W-10269,Álvaro Núñez Martínez,ALVARO.NUNEZ25@EXAMPLE.NET,+34 630 747 776,Getafe,PIC-02,2024-01-31,2024-02-10,1,4,157.70,si
+W-10389,Hugo Marín Rubio,Hugo.marin@example.com,690452931,Getafe,GRE-02,2026-11-21,2026-11-26,1,4,120.38,si
+W-10177,Alba Hernández Sanz,  alba.hernandez@example.org ,624-64-66-86,Getafe,RIA-01,2026-10-21,2026-11-08,2,4,285.69,no
+W-10327,Marta Rubio Pérez,,+34 632 168 707,Alcalá de Henares,VER-02,2024-08-22,2024-09-12,2,2,170.45,no
+W-10204,  Inés  Gómez,Ines.gomez@example.net,683-70-95-06,Madrid,GRE-02,2024-06-24,2024-07-28,2,2,225.28,si
+W-10317,Julia Delgado Ortega,julia.delgado@example.org,0034658938329,Guadalajara,CAZ-01,2024-03-04,2024-04-12,3,6,604.55,si
+W-10012,Rubén Molina Delgado,RUBEN.MOLINA@EXAMPLE.ORG,0034653477876,Valladolid,RIA-02,2024-05-24,2024-06-07,2,2,212.26,no
+W-10145,Valeria Garrido Torres,valeria.garrido97@example.net,669 79 61 56,Toledo,RIA-01,2024-05-25,2024-06-05,2,6,359.13,no
+W-10355,Paula García,paula.garcia56@example.org,0034602320930,Madrid,CAZ-01,2024-03-12,2024-03-30,2,4,233.62,si
+W-10132,Emma Blanco Molina,Emma.blanco57@example.com,686-21-07-61,Madrid,GUA-02,2024-11-02,2024-11-24,2,2,219.12,si
+W-10127,Mateo Muñoz,mateo.munoz80@example.org,665-01-33-27,Salamanca,RIA-02,2024-01-03,2024-02-10,2,4,296.77,no
+W-10158,María Alonso Sánchez,  maria.alonso@example.net ,0034663478923,Madrid,RIA-02,2024-04-17,2024-05-01,2,4,303.47,si
+W-10304,Andrea Álvarez Alonso,Andrea.alvarez@example.net,644-51-99-55,Valladolid,RIA-01,2024-04-06,2024-05-16,3,2,314.70,si
+W-10170,Sergio Suárez Suárez,sergio.suarez82@example.org,+34 660 553 848,Guadalajara,GRE-02,2026-03-20,2026-04-05,2,2,207.75,si
+W-10039,  Óscar  González,oscar.gonzalez88@example.org,693-97-61-58,Alcalá de Henares,RIA-02,2026-02-16,2026-03-04,2,4,247.03,si
+W-10073,Lucía Morales Vázquez,LUCIA.MORALES@EXAMPLE.ORG,673-54-86-43,Getafe,VER-01,2026-11-23,2026-12-09,2,2,165.71,si
+W-10352,  Sofía  González,sofia.gonzalez69@example.net,0034629775748,Madrid,VER-01,2024-05-10,2024-06-15,2,2,191.03,si
+W-10291,  Nerea  Vázquez Gómez,Nerea.vazquez2@example.com,677-13-27-44,Segovia,VER-01,2025-03-09,2025-04-16,1,4,141.62,si
+W-10036,Paula García Ramírez,Paula.garcia13@example.org,660013041,Getafe,GUA-01,2025-01-31,2025-02-08,2,4,288.94,si
+W-10427,María Gutiérrez Fernández,MARIA.GUTIERREZ11@EXAMPLE.ORG,0034674448607,Alcalá de Henares,CAZ-01,2025-04-24,2025-05-07,3,4,372.23,no
+W-10096,Daniel Muñoz Ortega,Daniel.munoz@example.net,+34 660 739 273,Alcalá de Henares,VER-01,2025-06-28,2025-07-07,2,4,283.92,si
+W-10003,Óscar Martínez Pérez,oscar.martinez45@example.org,+34 617 075 364,Getafe,GUA-02,2024-04-22,2024-05-14,3,6,498.34,si
+W-10274,Nerea Hernández,nerea.hernandez49@example.net,654 61 80 75,Ávila,VER-01,2025-08-24,2025-08-31,2,2,167.90,si
+W-10358,David Martínez,DAVID.MARTINEZ@EXAMPLE.COM,676287204,Madrid,VER-02,2025-11-25,2025-12-31,1,6,169.61,si
+W-10189,Diego Sánchez Ramírez,DIEGO.SANCHEZ@EXAMPLE.COM,661146351,Guadalajara,VER-02,2024-05-08,2024-06-04,1,2,103.78,si
+W-10353,Paula García Ortega,PAULA.GARCIA56@EXAMPLE.ORG,602320930,Madrid,CAZ-01,2026-08-18,2026-09-21,2,6,341.73,si
+W-10404,Mateo Alonso Serrano,mateo.alonso@example.org,668-57-21-30,Madrid,CAZ-01,2025-12-09,2026-01-06,3,2,290.34,si
+W-10035,  Paula  García Ramírez,paula.garcia13@example.org,660-01-30-41,Getafe,CAZ-01,2026-12-02,2026-12-24,3,4,435.67,si
+W-10019,María Navarro Garrido,maria.navarro77@example.com,697283792,Salamanca,PIC-01,2025-10-06,2025-10-12,1,4,151.88,si
+W-10160,Daniela Hernández Molina,  daniela.hernandez@example.com ,615-61-05-91,Toledo,RIA-01,2023-06-12,2023-07-20,2,2,202.70,no
+W-10283,Manuel Jiménez Gómez,manuel.jimenez6@example.org,0034603575058,Salamanca,VER-01,2025-09-03,2025-09-23,3,4,348.48,si
+W-10368,Daniela Pérez Romero,DANIELA.PEREZ@EXAMPLE.ORG,662-03-25-88,Guadalajara,RIA-02,2025-10-28,2025-11-20,2,4,270.89,no
+W-10314,Daniela Navarro Martín,  daniela.navarro3@example.net ,665-76-75-26,Madrid,GUA-01,2025-05-12,2025-05-24,1,4,142.11,si
+W-10340,Adrián Serrano Muñoz,Adrian.serrano@example.net,+34 665 351 904,Segovia,CAZ-01,2026-03-29,2026-04-30,2,4,274.42,no
+W-10306,Alejandro Ortega,ALEJANDRO.ORTEGA96@EXAMPLE.ORG,+34 678 605 183,Alcalá de Henares,VER-01,2024-01-14,2024-02-14,3,2,306.48,no
+W-10396,  Alba  Pérez,alba.perez@example.net,672575509,Valladolid,PIC-01,2023-10-07,2023-11-03,2,4,279.26,no
+W-10172,Julia Iglesias Medina,julia.iglesias@example.net,+34 667 090 727,Madrid,GUA-02,2026-04-24,2026-05-24,2,2,199.56,si
+W-10014,Daniela Blanco Ortega,daniela.blanco@example.net,+34 672 671 475,Getafe,RIA-01,2023-04-06,2023-04-14,2,2,226.83,no
+W-10126,Javier Ortega Alonso,javier.ortega54@example.org,+34 698 556 830,Ávila,GRE-02,2026-09-19,2026-10-21,2,4,315.52,no
+W-10387,Leo Torres Ramos,leo.torres@example.org,0034600110875,Madrid,RIA-01,2026-09-22,2026-09-28,1,4,140.43,si
+W-10421,Claudia Medina,claudia.medina54@example.net,+34 605 548 958,Madrid,PIC-01,2024-01-02,2024-01-27,3,2,301.60,no
+W-10214,Alejandro Castro,alejandro.castro@example.com,654316103,Madrid,PIC-01,2024-10-25,2024-11-01,2,6,368.25,si
+W-10182,Alba Muñoz Navarro,Alba.munoz73@example.org,653494042,Salamanca,RIA-01,2024-02-16,2024-03-14,3,4,439.22,si
+W-10148,Javier Fernández Pérez,javier.fernandez@example.com,+34 664 644 033,Alcalá de Henares,PIC-01,2024-03-06,2024-04-08,2,2,200.97,si
+W-10234,  Andrea  Rubio Serrano,andrea.rubio32@example,620-98-76-95,Madrid,VER-01,2023-10-21,2023-11-10,1,6,191.59,si
+W-10209,Noa Delgado Domínguez,Noa.delgado52@example.net,607 00 22 38,Toledo,GRE-02,2023-02-13,2023-03-13,2,4,273.34,no
+W-10134,Daniela Fernández Ramírez,daniela.fernandez@example.com,661-48-83-61,Madrid,PIC-02,2024-09-11,2024-10-03,2,4,272.56,si
+W-10271,Álvaro Núñez Martínez,ALVARO.NUNEZ25@EXAMPLE.NET,0034630747776,Getafe,GRE-02,2023-12-01,2023-12-16,1,6,188.51,si
+W-10161,Marta Castro Ortiz,marta.castro@example.net,+34 681 378 522,Madrid,RIA-01,2026-01-04,2026-01-26,2,4,266.17,no
+W-10365,Daniela Pérez Romero,daniela.perez@example.org,0034662032588,Guadalajara,VER-02,2025-06-01,2025-06-26,2,4,314.54,no
+W-10374,David Gómez Ortiz,DAVID.GOMEZ14@EXAMPLE.COM,654015672,Ávila,VER-01,2026-04-11,2026-04-18,2,2,178.27,si
+W-10395,  Nerea  Sanz Ramos,,656-79-95-17,Ávila,RIA-01,2023-01-11,2023-02-01,1,2,97.75,si
+W-10346,Julia Muñoz Morales,julia.munoz@example.org,0034604997916,Alcalá de Henares,GUA-03,2023-07-26,2023-08-15,1,4,133.56,no
+W-10459,  Óscar  Jiménez Castro,OSCAR.JIMENEZX@EXAMPLE.NET,646-31-21-27,Guadalajara,PIC-02,2023-12-23,2024-01-28,2,4,228.80,si
+W-10335,  Manuel  Sanz,manuel.sanz49@example.com,667 66 69 71,Madrid,VER-02,2025-02-16,2025-03-28,3,6,531.74,si
+W-10150,  Mateo  Núñez Castro,mateo.nunez14@example.com,619-88-90-42,Valladolid,GUA-02,2024-05-01,2024-05-15,2,4,248.81,si
+W-10046,Adrián Ramírez Álvarez,adrian.ramirez44@example.com,0034629128084,Alcalá de Henares,GUA-02,2025-09-28,2025-10-05,2,2,207.49,no
+W-10109,Hugo Ruiz Suárez,hugo.ruiz44@example.com,+34 612 061 769,Segovia,VER-02,2024-02-23,2024-03-25,2,2,178.49,no
+W-10056,Lucas Morales Suárez,lucas.morales@example.org,+34 688 357 951,Madrid,RIA-01,2024-02-21,2024-03-08,2,4,280.71,si
+W-10316,Julia Delgado Ortega,JULIA.DELGADO@EXAMPLE.ORG,658 93 83 29,Guadalajara,CAZ-01,2024-03-16,2024-04-22,1,6,149.10,si
+W-10436,Claudia Ortega Ramos,,0034602671868,Getafe,GUA-01,2025-01-27,2025-02-22,2,6,320.63,si
+W-10323,Inés Gómez,Ines.gomez32@example.org,0034659660268,Toledo,RIA-02,2026-06-09,2026-06-15,3,2,316.58,si
+W-10379,Paula Álvarez Morales,  paula.alvarez@example.net ,0034649920404,Segovia,VER-02,2024-11-23,2024-12-10,1,2,88.48,no
+W-10051,Noa Jiménez Alonso,Noa.jimenez83@example.org,0034684526309,Getafe,RIA-01,2025-05-17,2025-06-17,2,4,256.28,si
+W-10414,Rubén Ramos López,Ruben.ramos22@example.net,617 85 71 04,Madrid,VER-01,2026-05-25,2026-06-20,2,2,169.79,si
+W-10458,Óscar Jiménez Castro,OSCAR.JIMENEZ87@EXAMPLE.NET,646 31 21 27,Guadalajara,PIC-01,2024-08-18,2024-08-29,1,6,164.37,si
+W-10047,Andrea Morales Fernández,andrea.morales26@example.org,682 65 38 45,Madrid,CAZ-01,2024-08-30,2024-09-30,2,2,220.58,no
+W-10131,Emma Blanco Molina,  emma.blanco57@example.com ,686 21 07 61,Madrid,CAZ-01,2025-06-02,2025-07-12,1,2,102.60,si
+W-10022,Pablo Núñez Torres,PABLO.NUNEZ@EXAMPLE.ORG,0034693186032,Valladolid,GUA-02,2023-05-18,2023-06-12,2,2,213.92,si
+W-10100,Adrián Delgado Rodríguez,  adrian.delgado67@example.org ,0034636087243,Valladolid,CAZ-01,2024-04-19,2024-05-28,2,2,216.48,si
+W-10115,Alejandro Álvarez Rodríguez,ALEJANDRO.ALVAREZ@EXAMPLE.ORG,0034694260791,Valladolid,GUA-02,2024-12-11,2024-12-16,1,2,82.74,si
+W-10066,Claudia Gómez Torres,claudia.gomez@example.net,0034696775003,Salamanca,RIA-01,2023-06-06,2023-07-16,2,2,224.16,si
+W-10296,Alba Vázquez Martín,Alba.vazquez51@example.net,+34 642 651 162,Madrid,PIC-02,2025-08-26,2025-09-13,2,2,168.93,no
+W-10268,David Vázquez,david.vazquez83@example.net,+34 694 266 981,Toledo,GUA-01,2023-06-12,2023-06-22,1,2,94.15,si
+W-10135,Daniela Fernández Ramírez,,0034661488361,Madrid,PIC-01,2025-09-05,2025-09-18,1,4,142.88,si
+W-10282,Manuel Jiménez,,603575058,Salamanca,CAZ-01,2026-08-17,2026-09-20,2,2,192.23,si
+W-10338,Carla Gómez Gutiérrez,carla.gomez@example.org,+34 690 047 184,Alcalá de Henares,GRE-02,2024-03-29,2024-04-19,3,2,318.29,si
+W-10021,Lucía Rodríguez,lucia.rodriguez@example.com,0034654751779,Valladolid,GUA-02,2025-09-09,2025-10-13,2,4,284.13,si
+W-10276,Emma Romero Ramos,EMMA.ROMERO71@EXAMPLE.COM,641220284,Toledo,GUA-01,2026-04-18,2026-04-26,1,6,184.00,si
+W-10295,Alba Vázquez Martín,  alba.vazquez51@example.net ,642 65 11 62,Madrid,GRE-02,2025-07-14,2025-08-22,2,4,314.67,no
+W-10009,Sergio Moreno Gómez,,681-96-72-73,Madrid,VER-01,2025-01-15,2025-02-04,2,4,263.19,si
+W-10416,Rubén Ramos,Ruben.ramos22@example.net,617-85-71-04,Madrid,RIA-02,2024-03-27,2024-04-14,2,2,213.77,si
+W-10231,Leo Ortega Marín,LEO.ORTEGA@EXAMPLE.COM,651648078,Toledo,GUA-03,2025-04-14,2025-05-23,2,4,260.39,si
+W-10311,  María  Romero Díaz,maria.romero@example.com,604 17 26 14,Madrid,RIA-02,2025-08-21,2025-09-07,3,2,247.27,no
+W-10055,Irene Castro Martín,irene.castro49@example.net,693 21 57 11,Salamanca,RIA-02,2026-10-09,2026-10-30,3,2,281.79,si
+W-10328,  Marta  Rubio Pérez,Marta.rubio65@example.org,+34 632 168 707,Alcalá de Henares,GUA-01,2025-07-22,2025-08-25,2,6,344.39,no
+W-10303,Nerea Díaz García,Nerea.diaz48@example.com,+34 690 619 227,Alcalá de Henares,RIA-01,2025-08-25,2025-09-06,1,2,106.44,si
+W-10139,Marta Álvarez Serrano,  marta.alvarez41@example.net ,0034635161994,Madrid,GRE-02,2024-07-25,2024-08-12,2,4,292.20,si
+W-10255,Nerea Delgado Navarro,nerea.delgado48@example.com,648-10-13-31,Madrid,PIC-02,2025-11-22,2025-12-21,2,2,171.77,si
+W-10279,Jorge Gil,  jorge.gil53@example.com ,+34 679 785 575,Madrid,GUA-01,2023-09-25,2023-10-19,2,6,287.35,no
+W-10307,  Alejandro  Ortega García,  alejandro.ortega96@example.org ,678 60 51 83,Alcalá de Henares,RIA-01,2024-02-17,2024-03-14,2,4,270.82,no
+W-10030,Daniela Díaz Moreno,  daniela.diaz21@example.net ,0034617568205,Madrid,GUA-01,2026-11-09,2026-11-24,2,4,301.26,no
+W-10233,Andrea Rubio Serrano,  andrea.rubio32@example.com ,620987695,Madrid,VER-01,2023-01-21,2023-01-31,1,4,118.87,si
+W-10402,Sofía Morales,sofia.morales@example.org,0034622808569,Madrid,PIC-01,2024-12-17,2025-01-03,2,4,316.42,no
+W-10267,Alba Navarro Ruiz,ALBA.NAVARRO4@EXAMPLE.ORG,+34 645 618 634,Segovia,VER-02,2023-10-09,2023-10-14,2,4,238.28,no
+W-10200,Diego Martín,diego.martin@example.org,673-48-12-41,Salamanca,CAZ-01,2024-02-29,2024-03-28,3,2,323.40,si
+W-10088,Carla Pérez Ruiz,carla.perez95@example.org,663-60-82-44,Madrid,VER-02,2024-11-04,2024-11-22,1,2,84.03,si
+W-10243,  Nerea  Díaz López,Nerea.diaz15@example.net,0034674664323,Valladolid,CAZ-01,2025-02-22,2025-03-10,3,4,472.99,si
+W-10205,  Iván  Blanco García,  ivan.blanco@example.org ,615 17 80 13,Getafe,PIC-01,2023-08-18,2023-09-24,3,2,299.67,si
+W-10075,Mario Castro Gutiérrez,mario.castro85@example.org,+34 691 889 575,Valladolid,PIC-01,2024-08-17,2024-09-14,2,2,190.11,no
+W-10174,  Julia  Iglesias Medina,JULIA.IGLESIAS@EXAMPLE.NET,667090727,Madrid,GUA-02,2024-03-16,2024-04-08,2,4,280.95,si
+W-10220,  Irene  Delgado Garrido,IRENE.DELGADO@EXAMPLE.ORG,+34 663 787 760,Guadalajara,RIA-02,2026-08-17,2026-09-07,3,2,279.42,si
+W-10259,Lucía Ortiz Hernández,lucia.ortiz@example.com,681-95-96-10,Valladolid,GUA-01,2024-03-21,2024-04-07,3,2,342.15,si
+W-10399,Nerea Romero,NEREA.ROMERO@EXAMPLE.COM,614 38 15 96,Alcalá de Henares,PIC-02,2024-01-12,2024-02-20,2,2,173.83,no
+W-10065,Claudia Gómez Torres,claudia.gomez@example.net,+34 696 775 003,Salamanca,RIA-01,2025-01-01,2025-01-17,2,2,201.20,si
+W-10434,Claudia Ortega,Claudia.ortega@example.net,0034602671868,Getafe,GUA-03,2026-08-22,2026-09-11,3,4,470.03,si
+W-10258,Lucía Ortiz Hernández,LUCIA.ORTIZ@EXAMPLE.COM,+34 681 959 610,Valladolid,GRE-02,2024-06-04,2024-07-13,3,2,265.39,si
+W-10273,María Gutiérrez Romero,maria.gutierrez82@example.org,+34 686 134 069,Madrid,PIC-01,2024-01-22,2024-01-27,2,6,298.39,si
+W-10336,Javier Rubio Sánchez,javier.rubio89@example.org,+34 684 099 379,Salamanca,GRE-01,2025-02-17,2025-03-28,1,2,105.39,si
+W-10137,Marta Álvarez Serrano,MARTA.ALVAREZ41@EXAMPLE.NET,635 16 19 94,Madrid,GUA-03,2025-06-12,2025-06-29,2,2,168.92,si
+W-10266,Marta Álvarez Ortega,  marta.alvarez47@example.org ,659 49 80 65,Madrid,GUA-01,2026-08-11,2026-08-29,2,6,376.29,no
+W-10397,Irene Alonso Vázquez,irene.alonso63@example.org,693 52 97 50,Getafe,PIC-01,2026-07-31,2026-09-02,2,4,250.46,no
+W-10334,Manuel Sanz Molina,Manuel.sanz49@example.com,+34 667 666 971,Madrid,VER-02,2025-10-15,2025-11-19,1,2,82.45,si
+W-10102,Daniela Ramírez Gil,Daniela.ramirez11@example.com,633 04 28 45,Madrid,VER-02,2023-12-04,2023-12-19,2,4,227.10,si
+W-10253,Paula López Alonso,paula.lopez37@example.net,694 60 96 58,Alcalá de Henares,VER-02,2023-07-05,2023-08-10,2,2,173.73,si
+W-10173,Julia Iglesias Medina,julia.iglesias@example.net,0034667090727,Madrid,GUA-02,2025-08-04,2025-08-18,2,4,281.33,si
+W-10435,  Claudia  Ortega Ramos,CLAUDIA.ORTEGA@EXAMPLE.NET,+34 602 671 868,Getafe,CAZ-01,2025-11-08,2025-11-24,1,2,112.28,si
+W-10292,Alejandro Romero,Alejandro.romero@example.net,624-31-43-35,Segovia,RIA-01,2026-08-22,2026-09-13,1,2,112.34,no
+W-10373,Sergio Marín Gil,sergio.marin@example.com,0034695309552,Madrid,VER-01,2025-05-24,2025-06-02,2,2,169.09,si
+W-10405,Mateo Alonso Serrano,MATEO.ALONSO@EXAMPLE.ORG,0034668572130,Madrid,GUA-03,2026-08-18,2026-08-31,2,2,207.98,si
+W-10302,Nerea Díaz,nerea.diaz48@example.com,690-61-92-27,Alcalá de Henares,RIA-02,2024-06-23,2024-07-07,2,2,207.48,si
+W-10167,Paula Morales Navarro,paula.morales@example.net,+34 642 014 613,Getafe,VER-02,2023-08-04,2023-08-16,2,4,245.11,si
+W-10339,Rubén Domínguez Domínguez,  ruben.dominguez@example.com ,643 97 44 02,Madrid,PIC-02,2024-08-01,2024-08-17,2,6,298.76,si
+W-10256,Nerea Delgado Navarro,nerea.delgado48@example.com,648-10-13-31,Madrid,RIA-01,2026-08-19,2026-09-19,2,2,214.57,si
+W-10221,  Irene  Delgado,irene.delgado@example,663 78 77 60,Guadalajara,RIA-02,2025-04-07,2025-05-02,3,4,466.78,si
+W-10362,Leo Ramos Serrano,  leo.ramos17@example.com ,0034620559328,Madrid,CAZ-01,2025-01-30,2025-02-28,2,2,222.59,no
+W-10394,Nerea Sanz Ramos,NEREA.SANZ73@EXAMPLE.ORG,+34 656 799 517,Ávila,RIA-02,2024-10-16,2024-10-23,2,2,173.02,si
+W-10461,Adrián Fernández Martínez,  adrian.fernandezx@example.com ,677 44 65 12,Madrid,PIC-01,2024-11-09,2024-12-09,2,2,174.44,si
+W-10114,Sara Molina,SARA.MOLINA@EXAMPLE.NET,+34 637 298 711,Madrid,PIC-01,2025-05-31,2025-06-30,1,4,146.57,si
+W-10112,Sara Molina Marín,  sara.molina@example.net ,637-29-87-11,Madrid,CAZ-01,2023-06-16,2023-07-16,2,4,304.00,si
+W-10184,Iván García López,Ivan.garcia@example.net,600 52 00 70,Madrid,VER-02,2025-06-16,2025-07-18,3,2,288.58,si
+W-10446,Diego Marín González,  diego.marin@example.com ,0034627069834,Madrid,GUA-01,2026-02-12,2026-03-02,2,2,207.00,no
+W-10061,Lucas Ramírez Marín,lucas.ramirez16@example.org,+34 632 792 645,Toledo,CAZ-01,2024-01-07,2024-02-06,1,4,151.03,no
+W-10412,Rubén Medina Gil,ruben.medina55@example.net,0034638648237,Alcalá de Henares,GUA-01,2025-08-24,2025-09-08,2,2,174.27,si
+W-10108,Noa Ortega Torres,NOA.ORTEGA@EXAMPLE.ORG,642 71 05 12,Toledo,RIA-02,2024-08-09,2024-09-09,2,2,212.08,no
+W-10032,Javier Díaz Pérez,JAVIER.DIAZ@EXAMPLE.COM,0034648939494,Salamanca,VER-02,2023-07-07,2023-08-02,2,4,238.98,no
+W-10105,  Irene  García,,607418288,Salamanca,VER-01,2024-03-13,2024-03-26,2,2,211.15,no
+W-10104,Irene García Alonso,Irene.garcia@example.org,0034607418288,Salamanca,GUA-01,2024-05-23,2024-06-09,3,6,587.16,no
+W-10375,Daniela Pérez Gil,DANIELA.PEREZ43@EXAMPLE.COM,644 55 84 19,Segovia,GRE-01,2024-05-27,2024-06-10,3,4,429.99,si
+W-10146,Lucas García Domínguez,lucas.garcia@example.net,+34 654 705 670,Toledo,PIC-01,2024-03-23,2024-04-24,2,2,164.77,no
+W-10423,Paula Díaz Vázquez,paula.diaz96@example.net,649368636,Madrid,GRE-01,2026-06-10,2026-07-04,2,6,318.22,si
+W-10293,  Alejandro  Romero Ruiz,ALEJANDRO.ROMERO@EXAMPLE.NET,0034624314335,Segovia,VER-01,2024-01-29,2024-02-27,1,2,98.84,no
+W-10149,Mateo Núñez,MATEO.NUNEZ14@EXAMPLE.COM,+34 619 889 042,Valladolid,VER-01,2026-09-28,2026-10-20,2,2,190.25,si
+W-10123,Jorge Gómez Blanco,jorge.gomez72@example.org,+34 670 940 985,Toledo,PIC-01,2026-07-22,2026-07-27,1,4,149.71,no
+W-10281,Marta Delgado Molina,MARTA.DELGADO@EXAMPLE.COM,+34 677 483 640,Madrid,VER-01,2026-05-20,2026-06-04,2,2,173.11,no
+W-10457,Lucas García Núñez,  lucas.garciax@example.net ,642-30-40-54,Madrid,GUA-01,2024-07-01,2024-07-06,3,6,513.04,si
+W-10038,Óscar González Gil,Oscar.gonzalez88@example.org,693-97-61-58,Alcalá de Henares,RIA-01,2026-10-22,2026-11-13,2,2,229.02,si
+W-10315,Daniela Navarro Martín,daniela.navarro3@example.net,665-76-75-26,Madrid,GUA-02,2025-07-22,2025-08-11,2,2,183.55,si
+W-10351,Daniela Serrano Ruiz,daniela.serrano37@example.net,604810352,Madrid,CAZ-01,2025-02-17,2025-03-03,2,2,227.74,si
+W-10409,  Rubén  Medina Gil,  ruben.medina55@example.net ,638648237,Alcalá de Henares,GUA-01,2024-05-05,2024-05-22,2,2,183.55,si
+W-10300,  Nerea  Delgado Castro,  nerea.delgado@example.com ,+34 630 226 549,Segovia,PIC-02,2025-07-23,2025-08-05,3,4,433.75,si
+W-10451,Adrián González Muñoz,  adrian.gonzalezx84@example.org ,664-27-05-75,Ávila,GRE-01,2023-08-11,2023-09-07,2,4,240.74,no
+W-10448,Sara Suárez Martínez,sara.suarez89@example.net,+34 627 243 298,Salamanca,GUA-03,2024-10-15,2024-10-26,3,4,453.72,no
+W-10078,Irene Romero Suárez,  irene.romero@example.net ,685-56-89-83,Madrid,PIC-01,2024-06-19,2024-06-30,3,2,254.32,no
+W-10124,Jorge Gómez Blanco,jorge.gomez72@example.org,670-94-09-85,Toledo,PIC-01,2026-01-29,2026-02-04,2,4,301.48,no
+W-10076,Iván Ruiz Álvarez,Ivan.ruiz27@example.net,+34 686 193 073,Segovia,GRE-02,2024-08-10,2024-09-17,2,2,180.90,no
+W-10345,Julia Muñoz Morales,  julia.munoz@example.org ,604 99 79 16,Alcalá de Henares,GUA-03,2023-01-31,2023-03-07,2,2,182.91,no
+W-10193,Manuel Morales Rodríguez,Manuel.morales@example.net,0034679299239,Alcalá de Henares,PIC-01,2023-08-21,2023-09-06,1,6,172.77,no
+W-10097,Adrián Delgado,adrian.delgado67@example.org,636087243,Valladolid,CAZ-01,2024-12-29,2025-01-07,1,2,90.80,si
+W-10180,Nerea Molina Torres,NEREA.MOLINA16@EXAMPLE.COM,+34 616 886 561,Guadalajara,GUA-02,2023-12-05,2024-01-14,3,2,265.80,no
+W-10432,Nerea Ramírez Castro,Nerea.ramirez62@example.net,690-11-25-15,Valladolid,GUA-01,2026-11-25,2026-12-19,2,2,175.04,no
+W-10392,María Medina Martín,  maria.medina5@example.org ,644 08 18 69,Toledo,VER-01,2024-03-25,2024-04-17,2,6,295.60,si
+W-10424,Martina Serrano Gutiérrez,Martina.serrano19@example.net,673-59-64-85,Madrid,GRE-02,2023-06-08,2023-07-17,2,6,299.43,si
+W-10326,Marta Álvarez Gil,MARTA.ALVAREZ@EXAMPLE.COM,0034681183317,Madrid,GUA-02,2025-09-17,2025-10-09,2,2,229.77,no
+W-10156,Emma Romero Iglesias,Emma.romero62@example.net,629 60 17 96,Segovia,GUA-02,2024-07-20,2024-07-30,2,2,225.51,si
+W-10155,  Emma  Romero Iglesias,emma.romero62@example.net,0034629601796,Segovia,GUA-03,2024-05-03,2024-05-25,2,2,166.62,si
+W-10217,Inés Pérez,ines.perez@example.net,+34 682 386 135,Madrid,PIC-02,2023-08-12,2023-08-28,2,2,218.08,si
+W-10237,  Sergio  Delgado Sanz,sergio.delgado@example.com,0034660028220,Valladolid,GUA-02,2024-07-06,2024-08-02,1,2,113.09,si
+W-10415,Rubén Ramos López,ruben.ramos22@example.net,617 85 71 04,Madrid,VER-01,2025-06-10,2025-06-22,2,4,225.72,si
+W-10083,Sergio Fernández Garrido,  sergio.fernandez@example.com ,644 22 48 52,Madrid,GUA-01,2024-05-14,2024-06-09,2,2,194.24,no
+W-10433,Nerea Ramírez Castro,Nerea.ramirez62@example.net,+34 690 112 515,Valladolid,GUA-02,2025-10-05,2025-10-25,2,2,186.45,no
+W-10401,Sofía Morales Torres,sofia.morales@example.org,+34 622 808 569,Madrid,PIC-02,2023-11-20,2023-12-22,2,2,223.54,no
+W-10040,Óscar González,Oscar.gonzalez88@example.org,+34 693 976 158,Alcalá de Henares,CAZ-01,2026-02-13,2026-03-07,2,2,169.00,si
+W-10308,Alejandro Ortega García,alejandro.ortega96@example.org,+34 678 605 183,Alcalá de Henares,RIA-02,2024-09-09,2024-09-26,3,4,406.72,no
+W-10015,  Daniela  Blanco Ortega,daniela.blanco@example.net,0034672671475,Getafe,CAZ-01,2024-09-25,2024-10-26,1,4,154.00,no
+W-10245,Manuel Sanz Jiménez,Manuel.sanz85@example.org,641-53-44-79,Madrid,GRE-01,2026-11-21,2026-12-10,1,2,100.04,no
+W-10284,Martín Gutiérrez Domínguez,martin.gutierrez@example.net,0034691016992,Valladolid,GUA-02,2024-06-15,2024-07-02,2,2,173.72,si
+W-10163,  Javier  Fernández,javier.fernandez@example.org,634704247,Alcalá de Henares,GUA-02,2026-12-05,2026-12-25,2,2,225.56,no
+W-10201,Alejandro Gil,alejandro.gil91@example.com,+34 629 092 082,Segovia,GUA-03,2023-10-25,2023-11-05,1,6,185.52,si
+W-10223,Inés Ramos,  ines.ramos@example.net ,654242764,Guadalajara,GUA-02,2026-04-20,2026-05-22,3,4,380.91,si
+W-10214,Alejandro Castro,alejandro.castro@example.com,654316103,Madrid,PIC-01,2024-10-25,2024-11-01,2,6,368.25,si
+W-10196,Martina Gómez Suárez,MARTINA.GOMEZ@EXAMPLE.ORG,618-61-58-12,Ávila,CAZ-01,2025-11-24,2025-12-15,2,4,269.55,no
+W-10310,Javier Ramos,JAVIER.RAMOS64@EXAMPLE.COM,673 26 44 52,Valladolid,CAZ-01,2026-06-15,2026-07-25,2,6,335.90,no
+W-10289,Mario Blanco Hernández,mario.blanco@example.com,+34 667 471 473,Toledo,PIC-02,2024-09-17,2024-10-06,1,2,97.10,si
+W-10359,Diego Ortiz Sánchez,diego.ortiz@example.com,643-37-60-01,Getafe,GUA-03,2023-12-08,2023-12-26,2,2,174.60,no
+W-10275,Nerea Hernández Marín,NEREA.HERNANDEZ49@EXAMPLE.NET,0034654618075,Ávila,VER-01,2026-01-17,2026-02-10,2,4,229.43,si
+W-10429,Sara Martínez Sánchez,SARA.MARTINEZ@EXAMPLE.ORG,0034640554589,Valladolid,PIC-01,2026-07-11,2026-08-11,1,2,104.23,no
+W-10377,Nerea Rodríguez Núñez,,+34 639 439 491,Segovia,VER-01,2026-07-20,2026-08-09,2,6,382.39,no
+W-10250,Alba Iglesias Núñez,  alba.iglesias50@example.org ,629207425,Alcalá de Henares,GRE-01,2024-05-22,2024-06-28,1,4,155.73,no
+W-10278,Iván Rodríguez Jiménez,IVAN.RODRIGUEZ67@EXAMPLE.NET,657978176,Ávila,RIA-02,2025-08-05,2025-09-06,2,2,211.27,no
+W-10169,Hugo Hernández Rodríguez,hugo.hernandez@example.com,651478658,Ávila,GRE-01,2025-05-05,2025-05-13,2,6,302.32,si
+W-10070,Carla Gutiérrez Martínez,carla.gutierrez@example.com,+34 668 982 104,Salamanca,GRE-02,2024-12-03,2024-12-17,2,2,228.14,si
+W-10224,Inés Ramos Delgado,ines.ramos@example.net,654-24-27-64,Guadalajara,GUA-02,2026-04-05,2026-04-17,2,2,229.16,si
+W-10107,  Noa  Ortega Torres,  noa.ortega@example.org ,642 71 05 12,Toledo,GUA-01,2023-04-26,2023-05-21,3,2,276.08,no
+W-10356,Paula García Ortega,PAULA.GARCIA56@EXAMPLE.ORG,602-32-09-30,Madrid,CAZ-01,2025-12-15,2026-01-12,2,4,303.11,si
+W-10418,Nerea Suárez Delgado,NEREA.SUAREZ@EXAMPLE.NET,+34 652 285 395,Alcalá de Henares,PIC-02,2023-04-04,2023-04-14,2,2,216.30,no
+W-10236,Sergio Delgado,SERGIO.DELGADO@EXAMPLE.COM,+34 660 028 220,Valladolid,GUA-01,2026-09-23,2026-11-02,3,4,436.91,si
+W-10140,Marta Álvarez Serrano,Marta.alvarez41@example.net,635161994,Madrid,GRE-02,2025-11-09,2025-12-01,2,4,315.08,si
+W-10082,Sergio Fernández,sergio.fernandez@example.com,+34 644 224 852,Madrid,GUA-03,2023-10-30,2023-12-02,2,6,367.69,no
+W-10190,Diego Sánchez Ramírez,DIEGO.SANCHEZ@EXAMPLE.COM,661146351,Guadalajara,VER-02,2024-04-27,2024-05-13,1,2,85.39,si
+W-10080,Irene Romero Suárez,Irene.romero@example.net,685568983,Madrid,PIC-02,2023-03-29,2023-04-03,2,2,172.45,no
+W-10263,Sara Moreno Suárez,SARA.MORENO54@EXAMPLE.ORG,0034633697951,Ávila,PIC-02,2024-07-07,2024-08-02,2,2,213.21,no
+W-10380,Paula Álvarez Morales,  paula.alvarez@example.net ,0034649920404,Segovia,VER-01,2024-04-22,2024-05-04,2,6,371.13,no
+W-10277,Iván Rodríguez,Ivan.rodriguez67@example.net,657 97 81 76,Ávila,RIA-01,2024-05-07,2024-05-13,2,2,174.67,no
+W-10034,  Paula  García Ramírez,paula.garcia13@example.org,+34 660 013 041,Getafe,GUA-01,2024-08-10,2024-09-17,1,2,95.51,si
+W-10403,Sofía Morales Torres,Sofia.morales@example.org,622 80 85 69,Madrid,PIC-01,2025-09-18,2025-09-27,3,6,596.79,no
+W-10130,María Sánchez López,maria.sanchez@example.com,627-61-13-87,Alcalá de Henares,VER-02,2024-01-16,2024-02-05,1,2,103.60,si
+W-10320,Manuel Sanz Blanco,manuel.sanz91@example.net,637689177,Segovia,VER-01,2023-09-01,2023-09-08,2,2,176.95,si
+W-10407,Alejandro Molina Ramos,alejandro.molina@example.net,605 26 51 70,Alcalá de Henares,GUA-02,2023-11-06,2023-12-06,1,4,120.92,si
+W-10343,Julia Muñoz Morales,julia.munoz@example.org,604997916,Alcalá de Henares,PIC-01,2023-09-03,2023-09-21,3,4,394.09,no
+W-10052,Noa Jiménez,noa.jimenez83@example.org,684-52-63-09,Getafe,RIA-01,2025-08-21,2025-09-07,1,2,98.94,si
+W-10378,Paula Álvarez Morales,PAULA.ALVAREZ@EXAMPLE.NET,649 92 04 04,Segovia,VER-02,2023-11-02,2023-11-18,3,6,595.88,no
+W-10364,Martina Martínez Álvarez,,0034657612652,Toledo,GUA-01,2025-10-16,2025-11-10,2,2,166.97,no
+W-10091,Sergio Sánchez Ramos,Sergio.sanchez@example.com,697 97 80 25,Ávila,CAZ-01,2024-08-16,2024-08-21,1,2,84.78,no
+W-10202,Alejandro Gil Martín,,0034629092082,Segovia,GUA-02,2023-03-11,2023-04-18,2,4,286.55,si
+W-10058,Lucas Ramírez Marín,,+34 632 792 645,Toledo,PIC-02,2025-05-18,2025-05-29,2,2,187.92,no
+W-10413,Inés Gómez Suárez,ines.gomez@example.org,656-03-49-60,Alcalá de Henares,GUA-03,2024-11-02,2024-12-11,2,2,186.54,si
+W-10360,Diego Ortiz Sánchez,diego.ortiz@example.com,0034643376001,Getafe,GUA-02,2024-05-28,2024-07-05,2,2,192.25,no
+W-10241,Nerea Díaz López,  nerea.diaz15@example.net ,674 66 43 23,Valladolid,CAZ-01,2025-11-22,2026-01-01,2,6,319.12,si
+W-10094,Daniel Muñoz Ortega,DANIEL.MUNOZ@EXAMPLE.NET,660739273,Alcalá de Henares,CAZ-01,2025-10-13,2025-10-19,2,4,242.86,si
+W-10342,Adrián Serrano Muñoz,adrian.serrano@example.net,665 35 19 04,Segovia,CAZ-01,2026-05-13,2026-06-13,2,4,296.41,no
+W-10178,Irene Sanz Castro,  irene.sanz@example.net ,699-74-53-58,Guadalajara,RIA-02,2024-02-15,2024-03-06,1,2,90.78,no
+W-10382,  Elena  Torres González,Elena.torres32@example.org,0034691965200,Madrid,GRE-01,2023-07-23,2023-07-29,1,2,112.24,no
+W-10361,Leo Ramos Serrano,LEO.RAMOS17@EXAMPLE.COM,0034620559328,Madrid,CAZ-01,2024-09-22,2024-10-07,1,4,113.42,no
+W-10171,Julia Iglesias Medina,JULIA.IGLESIAS@EXAMPLE.NET,667 09 07 27,Madrid,GUA-02,2024-01-28,2024-02-26,2,6,376.58,si
+W-10005,Óscar Martínez,oscar.martinez45@example.org,617075364,Getafe,GUA-03,2024-01-02,2024-01-31,2,2,214.22,si
+W-10006,Paula Torres Martínez,Paula.torres91@example.org,684472940,Segovia,GUA-03,2025-06-18,2025-07-09,2,4,292.86,si
+W-10388,María Medina Pérez,maria.medina@example.org,+34 637 910 172,Alcalá de Henares,PIC-01,2023-08-06,2023-08-13,2,4,311.53,si
+W-10027,Lucas Ruiz Álvarez,LUCAS.RUIZ@EXAMPLE.NET,0034676472587,Valladolid,GRE-01,2024-09-12,2024-10-03,2,2,187.51,no
+W-10312,María Romero,  maria.romero@example.com ,0034604172614,Madrid,RIA-01,2025-06-19,2025-07-08,3,2,321.97,no
+W-10211,Elena Gómez,Elena.gomez@example.org,665501351,Getafe,PIC-02,2026-03-09,2026-03-28,2,2,220.74,no
+W-10026,Lucas Ruiz Álvarez,  lucas.ruiz@example.net ,676472587,Valladolid,GRE-01,2026-05-20,2026-06-07,3,2,321.31,no
+W-10186,Martina Hernández,martina.hernandez5@example.net,673305703,Madrid,GRE-01,2024-04-04,2024-05-03,2,2,203.55,si
+W-10101,Jorge Rodríguez Domínguez,JORGE.RODRIGUEZ@EXAMPLE.ORG,682819539,Salamanca,GUA-02,2026-08-13,2026-08-22,2,6,306.31,si
+W-10011,  Rubén  Molina,ruben.molina@example.org,653 47 78 76,Valladolid,RIA-02,2025-04-19,2025-05-04,2,4,291.09,no
+W-10229,Mario Molina Sanz,MARIO.MOLINA52@EXAMPLE.ORG,0034668771099,Madrid,RIA-02,2024-08-10,2024-09-07,2,2,175.24,no
+W-10188,  Martina  Hernández Sanz,,+34 673 305 703,Madrid,GRE-01,2024-04-21,2024-04-30,1,6,147.06,si
+W-10120,Irene Alonso Gil,irene.alonso83@example.com,+34 652 136 295,Madrid,GRE-02,2024-12-20,2024-12-27,1,2,84.04,si
+W-10251,  Alba  Iglesias Núñez,alba.iglesias50@example.org,629-20-74-25,Alcalá de Henares,GRE-01,2024-09-18,2024-09-26,2,6,369.66,no
+W-10299,  Mario  Moreno Fernández,mario.moreno@example.net,607-14-65-55,Madrid,PIC-02,2024-10-08,2024-10-30,2,6,332.13,si
+W-10381,Elena Torres González,elena.torres32@example.org,+34 691 965 200,Madrid,GRE-02,2025-01-18,2025-02-12,1,6,154.22,no
+W-10121,Javier Castro Ramos,javier.castro@example.org,0034645732840,Guadalajara,GRE-02,2025-03-23,2025-04-02,1,4,152.27,no
+W-10008,Sergio Moreno Gómez,sergio.moreno16@example.net,681-96-72-73,Madrid,RIA-02,2024-07-08,2024-07-19,2,6,298.65,si
+W-10363,Martina Martínez Álvarez,martina.martinez@example.com,657 61 26 52,Toledo,GUA-03,2024-08-29,2024-09-06,3,6,600.59,no
+W-10164,Javier Fernández Ortiz,JAVIER.FERNANDEZ@EXAMPLE.ORG,+34 634 704 247,Alcalá de Henares,GUA-02,2026-05-30,2026-06-27,2,2,220.16,no
+W-10345,Julia Muñoz Morales,  julia.munoz@example.org ,604 99 79 16,Alcalá de Henares,GUA-03,2023-01-31,2023-03-07,2,2,182.91,no
+W-10322,Inés Gómez Hernández,ines.gomez32@example.org,659-66-02-68,Toledo,RIA-02,2025-12-24,2025-12-31,1,4,149.36,si
+W-10244,Manuel Sanz Jiménez,manuel.sanz85@example.org,641-53-44-79,Madrid,RIA-02,2026-04-12,2026-05-19,3,2,332.08,no
+W-10062,Javier Iglesias Romero,javier.iglesias82@example.org,+34 652 814 497,Madrid,VER-01,2024-12-02,2024-12-30,3,4,463.47,no
+W-10452,Óscar Torres García,oscar.torres@example.com,639 29 23 91,Valladolid,CAZ-01,2026-05-30,2026-06-29,3,2,255.72,no
+W-10049,Marta Vázquez Castro,MARTA.VAZQUEZ@EXAMPLE.ORG,642 10 83 94,Guadalajara,CAZ-01,2024-01-01,2024-01-18,2,2,164.46,no
+W-10059,Lucas Ramírez,Lucas.ramirez16@example.org,0034632792645,Toledo,GUA-01,2025-12-04,2025-12-24,2,2,228.78,no
+W-10419,Leo Núñez Díaz,LEO.NUNEZ@EXAMPLE.ORG,+34 609 511 790,Madrid,GUA-01,2026-09-02,2026-10-03,2,2,210.40,no
+W-10153,Paula Sánchez,Paula.sanchez48@example.com,0034660278046,Salamanca,VER-02,2024-12-19,2025-01-17,2,4,309.48,si
+W-10238,Pablo Núñez Martín,Pablo.nunez90@example.net,684-42-78-20,Salamanca,PIC-02,2023-12-12,2023-12-20,2,2,224.86,si
+W-10308,Alejandro Ortega García,alejandro.ortega96@example.org,+34 678 605 183,Alcalá de Henares,RIA-02,2024-09-09,2024-09-26,3,4,406.72,no
+W-10138,Marta Álvarez Serrano,marta.alvarez41@example.net,635 16 19 94,Madrid,PIC-02,2023-07-09,2023-08-02,1,4,140.49,si
+W-10228,Mario Molina Sanz,Mario.molina52@example.org,668 77 10 99,Madrid,RIA-01,2023-12-26,2024-01-27,2,2,203.24,no
+W-10261,  Lucas  Alonso Rubio,lucas.alonso37@example.com,0034609218890,Guadalajara,GRE-01,2024-11-11,2024-12-18,2,2,230.13,no
+W-10125,Jorge Gómez Blanco,JORGE.GOMEZ72@EXAMPLE.ORG,0034670940985,Toledo,PIC-01,2025-07-04,2025-07-12,2,4,280.31,no
+W-10064,Claudia Gómez Torres,claudia.gomez@example.net,0034696775003,Salamanca,RIA-02,2024-07-30,2024-08-11,1,2,88.48,si
+W-10144,Jorge Blanco Jiménez,Jorge.blanco26@example.net,+34 684 441 930,Alcalá de Henares,RIA-02,2024-03-28,2024-04-11,2,2,223.76,no
+W-10093,Javier Álvarez Rodríguez,  javier.alvarez31@example.net ,619-81-52-47,Madrid,CAZ-01,2025-05-31,2025-06-29,1,2,104.59,no
+W-10063,  Martín  Ramírez Torres,MARTIN.RAMIREZ@EXAMPLE.COM,0034678836550,Madrid,VER-02,2025-06-11,2025-07-02,2,2,179.62,no
+W-10142,Jorge Blanco Jiménez,,684-44-19-30,Alcalá de Henares,PIC-02,2026-06-10,2026-06-15,2,4,243.43,no
+W-10090,Claudia Martínez,CLAUDIA.MARTINEZ@EXAMPLE.COM,658 88 14 40,Valladolid,GRE-01,2025-11-25,2025-12-23,2,4,283.99,no
+W-10048,Iván Morales Marín,IVAN.MORALES90@EXAMPLE.COM,632 62 70 58,Getafe,GUA-03,2024-08-29,2024-09-25,3,2,330.48,no
+W-10333,Pablo Navarro Pérez,Pablo.navarro@example.org,647260012,Valladolid,RIA-02,2026-02-10,2026-03-20,2,2,201.53,si
+W-10067,Claudia Gómez Torres,claudia.gomez@example.net,696-77-50-03,Salamanca,PIC-02,2025-06-10,2025-06-21,1,4,136.95,si
+W-10457,Lucas García Núñez,  lucas.garciax@example.net ,642-30-40-54,Madrid,GUA-01,2024-07-01,2024-07-06,3,6,513.04,si
+W-10417,  Nerea  Suárez Delgado,nerea.suarez@example.net,0034652285395,Alcalá de Henares,PIC-02,2024-06-29,2024-07-11,1,4,114.18,no
+W-10329,Noa Medina Martínez,Noa.medina48@example.net,636-75-12-72,Valladolid,RIA-01,2024-09-17,2024-10-08,2,2,202.21,no
+W-10349,Sofía Romero Hernández,SOFIA.ROMERO25@EXAMPLE.ORG,638 17 21 68,Getafe,GRE-01,2025-05-12,2025-05-29,2,4,254.63,si
+W-10198,Daniel Morales Torres,daniel.morales13@example.org,648506635,Alcalá de Henares,CAZ-01,2024-05-08,2024-06-13,1,2,108.99,si
+W-10453,Óscar Torres García,oscar.torresx@example.net,639-29-23-91,Valladolid,PIC-02,2025-09-07,2025-10-10,2,4,241.64,no
+W-10095,Daniel Muñoz Ortega,Daniel.munoz@example.net,0034660739273,Alcalá de Henares,VER-02,2025-01-26,2025-02-22,2,2,184.21,si
+W-10098,Adrián Delgado Rodríguez,Adrian.delgado67@example.org,636-08-72-43,Valladolid,CAZ-01,2024-10-16,2024-10-21,1,4,156.09,si
+W-10136,Daniela Fernández,daniela.fernandez@example.com,661488361,Madrid,PIC-01,2025-12-05,2025-12-14,3,6,598.73,si
+W-10203,Alejandro Gil Martín,alejandro.gil91@example.com,629092082,Segovia,GUA-03,2024-10-03,2024-10-26,3,2,262.71,si
+W-10408,Alejandro Molina,Alejandro.molina@example.net,605265170,Alcalá de Henares,GUA-03,2024-12-13,2025-01-05,1,4,124.79,si
+W-10232,Andrea Rubio Serrano,andrea.rubio32@example.com,620-98-76-95,Madrid,VER-01,2023-09-21,2023-10-23,2,2,168.00,si
+W-10116,  Leo  Romero Blanco,leo.romero@example.net,0034644796745,Valladolid,GRE-01,2023-07-04,2023-08-09,2,2,186.98,si
+W-10152,Paula Sánchez López,PAULA.SANCHEZ48@example,0034660278046,Salamanca,VER-02,2025-01-05,2025-01-13,3,4,361.66,si
+W-10235,Sergio Delgado Sanz,Sergio.delgado@example,660-02-82-20,Valladolid,GUA-03,2026-04-10,2026-05-16,2,2,179.63,si
+W-10016,María Martínez García,maria.martinez6@example.net,698 19 33 19,Valladolid,GUA-03,2024-03-31,2024-04-06,2,6,388.40,no
+W-10141,Rubén Delgado Ruiz,RUBEN.DELGADO38@EXAMPLE.NET,+34 664 089 487,Segovia,RIA-02,2024-09-08,2024-10-02,3,6,451.08,no
+W-10176,Alba Hernández,alba.hernandez@example.org,624-64-66-86,Getafe,GUA-02,2026-03-06,2026-03-26,3,2,272.58,no
+W-10450,Adrián González,  adrian.gonzalez42@example.com ,664270575,Ávila,GRE-02,2024-04-22,2024-05-05,2,4,271.63,no
+W-10270,Álvaro Núñez Martínez,Alvaro.nunez25@example.net,+34 630 747 776,Getafe,GRE-01,2024-02-01,2024-02-09,3,6,432.58,si
+W-10029,Daniela Díaz Moreno,DANIELA.DIAZ21@EXAMPLE.NET,0034617568205,Madrid,GUA-02,2025-04-16,2025-05-25,2,2,192.58,no
+W-10430,  Nerea  Ramírez Castro,Nerea.ramirez62@example.net,0034690112515,Valladolid,GUA-03,2025-06-09,2025-07-03,2,2,222.87,no
+W-10437,Claudia Ortega Ramos,Claudia.ortega@example.net,0034602671868,Getafe,RIA-02,2025-11-23,2025-12-17,2,4,311.79,si
+W-10287,Noa Gómez,noa.gomez16@example.net,674-51-43-51,Madrid,PIC-01,2025-03-20,2025-04-23,2,6,317.03,si
+W-10262,  Sara  Moreno Suárez,  sara.moreno54@example.org ,0034633697951,Ávila,GRE-01,2025-07-06,2025-07-26,2,2,165.93,no
+W-10023,Lucía Gómez Medina,LUCIA.GOMEZ69@EXAMPLE.COM,+34 638 222 646,Segovia,CAZ-01,2024-03-21,2024-04-21,2,2,227.02,si
+W-10254,Paula López Alonso,paula.lopez37@example.net,694609658,Alcalá de Henares,VER-01,2023-07-31,2023-08-25,2,4,288.83,si
+W-10272,Álvaro Núñez Martínez,ALVARO.NUNEZ25@EXAMPLE.NET,630 74 77 76,Getafe,GRE-02,2024-05-14,2024-06-12,2,6,380.25,si
+W-10372,  Valeria  Romero Muñoz,  valeria.romero32@example.org ,0034635772108,Madrid,GUA-01,2026-02-13,2026-03-22,2,2,178.61,si
+W-10044,Valeria Jiménez Núñez,valeria.jimenez@example.org,0034610285940,Madrid,GRE-02,2025-09-05,2025-09-13,2,4,278.13,si
+W-10069,Irene Molina,IRENE.MOLINA20@EXAMPLE.COM,695183801,Getafe,CAZ-01,2024-05-08,2024-05-15,2,4,227.58,si
+W-10367,Daniela Pérez Romero,daniela.perez@example.org,662-03-25-88,Guadalajara,VER-01,2023-11-02,2023-11-20,3,4,465.01,no
+W-10428,  Mario  Moreno Sánchez,Mario.moreno20@example.org,645 31 45 30,Segovia,RIA-02,2024-08-13,2024-09-19,3,2,333.74,no
+W-10297,Alba Vázquez,alba.vazquez51@example.net,0034642651162,Madrid,PIC-02,2025-11-08,2025-12-07,2,2,216.81,no
+W-10087,  Mateo  Díaz Gutiérrez,mateo.diaz@example.org,678-97-13-31,Ávila,GUA-01,2025-03-23,2025-04-07,2,4,244.32,si
+W-10385,Leo Torres,leo.torres@example.org,0034600110875,Madrid,VER-01,2026-03-25,2026-04-16,1,6,146.93,si
+W-10071,Elena Morales,elena.morales42@example.com,+34 655 559 747,Ávila,GUA-01,2026-04-01,2026-04-20,3,2,298.26,si
+W-10077,Iván Ruiz Álvarez,  ivan.ruiz27@example.net ,686-19-30-73,Segovia,RIA-01,2023-09-15,2023-10-18,2,4,236.93,no
+W-10017,María Martínez García,MARIA.MARTINEZ6@EXAMPLE.NET,698-19-33-19,Valladolid,RIA-02,2024-10-09,2024-11-06,3,4,347.97,no
+W-10206,Iván Blanco García,IVAN.BLANCO@EXAMPLE.ORG,+34 615 178 013,Getafe,RIA-02,2023-06-14,2023-06-29,3,4,419.81,si
+W-10438,Mateo Sanz Serrano,MATEO.SANZ11@EXAMPLE.NET,603 07 48 99,Salamanca,RIA-01,2023-02-13,2023-03-15,1,2,100.21,si
+W-10240,Nerea Díaz López,nerea.diaz15@example.net,0034674664323,Valladolid,CAZ-01,2025-09-12,2025-10-21,3,2,344.14,si
+W-10422,  Iván  Ramos Sánchez,Ivan.ramos92@example.com,625 89 66 49,Toledo,PIC-01,2025-01-12,2025-02-16,2,2,208.72,si
+W-10391,Hugo Marín,hugo.marin@example.com,0034690452931,Getafe,GRE-02,2024-12-19,2025-01-22,3,4,389.77,si
+W-10215,Alejandro Castro Rodríguez,  alejandro.castro@example.com ,654 31 61 03,Madrid,GUA-03,2025-10-03,2025-10-20,1,4,135.06,si
+W-10321,Manuel Sanz Blanco,,637 68 91 77,Segovia,VER-02,2023-02-02,2023-02-20,2,4,308.99,si
+W-10002,Óscar Martínez Pérez,OSCAR.MARTINEZ45@EXAMPLE.ORG,617-07-53-64,Getafe,GRE-02,2025-09-17,2025-10-20,3,2,295.76,si
+W-10110,  Lucía  Medina,Lucia.medina@example,616 34 99 92,Madrid,RIA-01,2025-02-11,2025-02-28,2,4,253.34,si
+W-10004,Óscar Martínez Pérez,oscar.martinez45@example.org,617-07-53-64,Getafe,GRE-02,2024-01-02,2024-01-22,1,6,195.89,si
+W-10099,  Adrián  Delgado Rodríguez,  adrian.delgado67@example.org ,+34 636 087 243,Valladolid,CAZ-01,2024-02-08,2024-03-09,2,4,224.93,si
+W-10086,Noa Martínez Serrano,noa.martinez21@example.net,663 23 37 35,Ávila,CAZ-01,2025-10-05,2025-11-08,2,2,204.30,si
+W-10072,Elena Morales Garrido,elena.morales42@example.com,655-55-97-47,Ávila,GUA-02,2025-08-27,2025-10-01,2,4,254.95,si
+W-10092,Javier Álvarez Rodríguez,  javier.alvarez31@example.net ,619815247,Madrid,CAZ-01,2025-01-25,2025-02-17,3,2,321.11,no
+W-10168,Hugo Hernández Rodríguez,Hugo.hernandez@example.com,651-47-86-58,Ávila,GUA-02,2024-07-10,2024-08-17,2,4,257.82,si
+W-10079,Irene Romero Suárez,irene.romero@example.net,685-56-89-83,Madrid,PIC-02,2023-05-27,2023-07-03,2,2,226.61,no
+W-10290,Mario Blanco,mario.blanco@example.com,667471473,Toledo,PIC-01,2024-07-13,2024-08-03,2,2,166.00,si
+W-10178,Irene Sanz Castro,  irene.sanz@example.net ,699-74-53-58,Guadalajara,RIA-02,2024-02-15,2024-03-06,1,2,90.78,no
+W-10007,Daniel Marín Ortiz,DANIEL.MARIN54@EXAMPLE.NET,616 89 76 84,Valladolid,GRE-01,2024-05-15,2024-05-24,3,6,449.54,si
+W-10183,Diego López Ortiz,diego.lopez48@example.net,+34 644 602 619,Madrid,GUA-02,2023-03-15,2023-04-11,2,2,172.09,si
+W-10166,Javier Fernández Ortiz,Javier.fernandez@example.org,0034634704247,Alcalá de Henares,GUA-01,2026-03-13,2026-03-20,2,2,210.13,no
+W-10386,Leo Torres Ramos,  leo.torres@example.org ,0034600110875,Madrid,VER-02,2024-10-19,2024-11-19,2,2,230.29,si
+W-10252,Adrián Sánchez Suárez,adrian.sanchez93@example.org,0034663452606,Guadalajara,VER-01,2025-05-11,2025-05-30,3,4,389.82,si
+W-10447,Diego Marín,Diego.marinx@example.org,+34 627 069 834,Madrid,GUA-01,2025-12-19,2026-01-23,2,6,293.22,no
+W-10383,María Hernández Gutiérrez,maria.hernandez61@example.com,676 41 52 49,Madrid,RIA-02,2024-07-09,2024-08-08,2,4,241.90,no
+W-10053,Javier Jiménez Delgado,Javier.jimenez@example.org,625-82-20-18,Madrid,PIC-01,2025-09-25,2025-10-24,2,6,371.23,si
+W-10246,  Sara  López Castro,Sara.lopez91@example.net,+34 690 332 126,Salamanca,GUA-03,2026-09-09,2026-10-15,2,4,236.45,no
+W-10010,Javier Álvarez Ortiz,JAVIER.ALVAREZ@EXAMPLE.COM,+34 648 876 634,Toledo,PIC-01,2026-09-05,2026-09-28,2,4,308.93,no
+W-10033,Pablo Jiménez,PABLO.JIMENEZ9@EXAMPLE.ORG,0034605218549,Ávila,PIC-02,2025-11-05,2025-12-06,2,2,180.34,no
+W-10225,  Marta  Álvarez Iglesias,marta.alvarez30@example.net,0034666047139,Valladolid,VER-02,2026-05-22,2026-07-01,2,2,214.45,no
+W-10454,Rubén Fernández Domínguez,RUBEN.FERNANDEZ16@EXAMPLE.NET,+34 647 196 683,Valladolid,RIA-01,2024-11-19,2024-12-03,2,2,204.29,si
+W-10445,Óscar Castro Ramos,oscar.castrox@example.org,640148612,Madrid,GUA-03,2024-11-15,2024-11-20,1,2,81.94,si
+W-10249,  Alba  Iglesias Núñez,ALBA.IGLESIAS50@EXAMPLE.ORG,629 20 74 25,Alcalá de Henares,VER-01,2024-05-10,2024-06-02,2,4,230.84,no
+W-10242,Nerea Díaz López,  nerea.diaz15@example.net ,+34 674 664 323,Valladolid,CAZ-01,2024-02-07,2024-03-13,3,4,470.12,si
+W-10222,Irene Delgado Garrido,Irene.delgado@example.org,0034663787760,Guadalajara,RIA-02,2025-09-18,2025-10-26,1,2,102.80,si
+W-10133,Daniela Fernández Ramírez,daniela.fernandez@example.com,+34 661 488 361,Madrid,PIC-02,2026-03-02,2026-03-22,1,2,93.34,si
+W-10159,  María  Alonso,Maria.alonso@example.net,0034663478923,Madrid,RIA-02,2023-11-01,2023-12-05,2,4,269.64,si
+W-10165,Javier Fernández Ortiz,JAVIER.FERNANDEZ@EXAMPLE.ORG,634 70 42 47,Alcalá de Henares,GUA-03,2024-03-30,2024-05-04,2,2,213.21,no
+W-10257,  Lucía  Ortiz Hernández,lucia.ortiz@example.com,0034681959610,Valladolid,GRE-02,2025-11-19,2025-12-13,1,2,91.99,si
+W-10371,Noa Díaz Marín,,0034685100294,Madrid,RIA-01,2024-07-28,2024-08-09,3,4,379.60,si
+W-10265,Sara Moreno,  sara.moreno54@example.org ,+34 633 697 951,Ávila,PIC-02,2024-02-04,2024-02-09,2,6,302.96,no
+W-10280,Inés Medina Delgado,INES.MEDINA@EXAMPLE.ORG,667088785,Madrid,CAZ-01,2025-09-14,2025-09-20,2,2,177.51,no
+W-10431,Nerea Ramírez Castro,nerea.ramirez62@example.net,690 11 25 15,Valladolid,GUA-01,2025-08-25,2025-09-25,2,2,180.94,no
+W-10162,Leo Álvarez Marín,Leo.alvarez@example.net,675332571,Ávila,PIC-02,2025-09-28,2025-10-13,2,2,166.39,no
+W-10081,Sergio Fernández Garrido,SERGIO.FERNANDEZ@EXAMPLE.COM,644 22 48 52,Madrid,GUA-02,2023-11-11,2023-12-20,2,6,289.63,no
+W-10370,Noa Díaz Marín,Noa.diaz@example.org,+34 685 100 294,Madrid,RIA-02,2023-11-15,2023-12-20,2,4,235.32,si
+W-10390,Hugo Marín Rubio,hugo.marin@example.com,690 45 29 31,Getafe,CAZ-01,2026-10-15,2026-11-15,1,2,113.44,si
+W-10001,Valeria Navarro Ortega,valeria.navarro94@example.net,0034613998698,Segovia,GUA-02,2023-09-19,2023-10-29,2,4,257.06,si
+W-10084,Sara Martín,sara.martin@example.org,0034697804385,Ávila,PIC-01,2024-01-08,2024-01-26,2,6,298.63,si
+W-10350,Sofía Romero Hernández,sofia.romero25@example.org,638172168,Getafe,GRE-02,2024-01-19,2024-02-19,1,4,113.77,si
+W-10425,Mario Ortiz Martínez,mario.ortiz@example.org,606 41 97 11,Madrid,GUA-01,2023-01-18,2023-02-02,2,2,206.60,si
+W-10194,Manuel Morales,MANUEL.MORALES@EXAMPLE.NET,679 29 92 39,Alcalá de Henares,PIC-02,2023-10-26,2023-11-29,1,4,137.84,no
+W-10187,Martina Hernández Sanz,MARTINA.HERNANDEZ5@EXAMPLE.NET,+34 673 305 703,Madrid,VER-02,2025-03-30,2025-05-03,2,6,315.97,si
+W-10420,Emma Martínez Ramírez,EMMA.MARTINEZ90@EXAMPLE.NET,614-46-13-43,Madrid,GRE-01,2025-11-22,2025-12-10,1,2,104.53,no
+W-10113,Sara Molina Marín,,637 29 87 11,Madrid,GRE-02,2024-10-28,2024-11-08,1,2,105.20,si
+W-10357,David Martínez,DAVID.MARTINEZ@EXAMPLE.COM,+34 676 287 204,Madrid,VER-01,2024-02-11,2024-03-05,2,2,218.90,si
+W-10196,Martina Gómez Suárez,MARTINA.GOMEZ@EXAMPLE.ORG,618-61-58-12,Ávila,CAZ-01,2025-11-24,2025-12-15,2,4,269.55,no
+W-10344,Julia Muñoz Morales,julia.munoz@example.org,+34 604 997 916,Alcalá de Henares,GUA-02,2024-05-22,2024-06-07,1,6,201.60,no
+W-10013,Rubén Molina Delgado,RUBEN.MOLINA@EXAMPLE.ORG,+34 653 477 876,Valladolid,RIA-02,2024-07-02,2024-07-16,3,2,334.66,no
+W-10216,Carla Sánchez Domínguez,carla.sanchez84@example.com,605 11 48 29,Madrid,GRE-02,2024-02-18,2024-02-27,2,4,240.41,si
+W-10054,Irene Castro Martín,irene.castro49@example.net,0034693215711,Salamanca,RIA-02,2026-06-25,2026-07-20,2,2,215.79,si
+W-10347,Sergio Ruiz,  sergio.ruiz95@example.net ,670788745,Ávila,RIA-01,2025-06-11,2025-06-17,1,2,98.49,no
+W-10143,Jorge Blanco Jiménez,JORGE.BLANCO26@EXAMPLE.NET,684441930,Alcalá de Henares,RIA-02,2024-02-09,2024-03-11,2,2,208.02,no
+W-10028,Daniela Díaz Moreno,  daniela.diaz21@example.net ,0034617568205,Madrid,GUA-01,2024-10-17,2024-11-02,1,2,85.25,no
+W-10057,  Elena  Jiménez Navarro,ELENA.JIMENEZ26@EXAMPLE.COM,0034688557652,Toledo,GUA-01,2024-08-06,2024-08-17,2,2,165.31,no
+W-10219,Inés Pérez Rubio,  ines.perez@example.net ,+34 682 386 135,Madrid,GRE-02,2023-01-30,2023-02-06,2,2,204.19,si
+W-10207,Mateo Serrano Hernández,mateo.serrano13@example.net,678 27 60 82,Ávila,VER-02,2023-06-29,2023-08-01,1,2,99.76,no
+W-10179,Álvaro Ruiz Moreno,alvaro.ruiz93@example.net,634 96 77 04,Guadalajara,VER-01,2024-09-08,2024-09-22,2,6,298.01,no
+W-10191,Andrea González Fernández,Andrea.gonzalez97@example.com,603004263,Getafe,CAZ-01,2026-03-12,2026-04-10,2,6,399.27,no
+W-10366,  Daniela  Pérez Romero,daniela.perez@example.org,+34 662 032 588,Guadalajara,VER-02,2025-07-05,2025-08-12,3,2,269.46,no
+W-10192,Martín Domínguez Ruiz,martin.dominguez@example.com,630-12-67-08,Salamanca,GRE-02,2026-07-24,2026-08-29,2,2,175.30,no
+W-10426,Nerea Rubio Rodríguez,nerea.rubio@example.org,0034675142930,Madrid,VER-02,2024-04-06,2024-04-22,2,2,203.06,si
+W-10106,Elena Castro Gil,ELENA.CASTRO@EXAMPLE.COM,0034613006681,Valladolid,GUA-01,2023-11-12,2023-12-20,2,6,300.20,no
+W-10117,Leo Romero Blanco,leo.romero@example.net,644-79-67-45,Valladolid,GRE-01,2024-01-15,2024-02-05,2,4,313.67,si
+W-10170,Sergio Suárez Suárez,sergio.suarez82@example.org,+34 660 553 848,Guadalajara,GRE-02,2026-03-20,2026-04-05,2,2,207.75,si
+W-10331,Noa Medina Martínez,noa.medina48@example.net,636 75 12 72,Valladolid,RIA-01,2024-03-07,2024-04-09,2,6,331.36,no
+W-10138,Marta Álvarez Serrano,marta.alvarez41@example.net,635 16 19 94,Madrid,PIC-02,2023-07-09,2023-08-02,1,4,140.49,si
+W-10122,Jorge Gómez Blanco,Jorge.gomez72@example.org,670 94 09 85,Toledo,GUA-03,2026-12-04,2026-12-13,1,2,105.36,no
+W-10341,Adrián Serrano Muñoz,ADRIAN.SERRANO@EXAMPLE.NET,665351904,Segovia,CAZ-01,2025-03-30,2025-04-15,2,2,229.99,no
+W-10288,Noa Gómez Blanco,  noa.gomez16@example.net ,674 51 43 51,Madrid,PIC-02,2026-03-13,2026-03-24,1,4,142.76,si
+W-10460,Adrián Fernández Martínez,ADRIAN.FERNANDEZ@EXAMPLE.NET,+34 677 446 512,Madrid,VER-02,2024-08-28,2024-09-28,1,4,132.58,si
+W-10354,Paula García Ortega,PAULA.GARCIA56@EXAMPLE.ORG,+34 602 320 930,Madrid,CAZ-01,2026-02-20,2026-03-16,2,4,290.45,si
+W-10218,Inés Pérez,Ines.perez@example.net,0034682386135,Madrid,CAZ-01,2024-06-30,2024-07-22,2,2,230.01,si
+W-10037,Paula García,paula.garcia13@example.org,660013041,Getafe,CAZ-01,2026-07-03,2026-08-08,3,2,288.25,si
+W-10285,Martín Gutiérrez Domínguez,Martin.gutierrez@example.net,+34 691 016 992,Valladolid,GUA-03,2025-02-02,2025-03-01,1,2,84.89,si
+W-10319,Manuel Sanz Blanco,manuel.sanz91@example.net,637689177,Segovia,GUA-03,2023-09-25,2023-10-30,2,6,312.72,si
+W-10247,Carla Jiménez,carla.jimenez12@example.net,638312947,Madrid,CAZ-01,2024-03-10,2024-03-26,2,2,199.17,no
+W-10298,  Óscar  Fernández Ruiz,OSCAR.FERNANDEZ40@EXAMPLE.COM,610 52 86 59,Valladolid,CAZ-01,2025-07-23,2025-07-30,1,2,99.19,no
+W-10318,Daniela Moreno Martínez,DANIELA.MORENO49@EXAMPLE.ORG,657 06 01 69,Valladolid,RIA-01,2024-07-25,2024-08-06,2,2,199.31,si
+W-10175,Valeria Álvarez Pérez,valeria.alvarez5@example.org,+34 663 343 701,Madrid,PIC-02,2024-07-18,2024-08-05,2,2,184.26,si
+W-10332,Noa Medina Martínez,noa.medina48@example.net,636 75 12 72,Valladolid,RIA-01,2026-04-27,2026-05-06,2,6,367.13,no
+W-10111,Lucía Medina Álvarez,lucia.medina@example.com,616 34 99 92,Madrid,RIA-02,2024-05-09,2024-06-13,2,2,226.39,si
+W-10264,  Sara  Moreno Suárez,,0034633697951,Ávila,PIC-02,2025-09-02,2025-09-23,2,6,349.40,no
+W-10226,Martín Rodríguez Alonso,  martin.rodriguez55@example.net ,665-70-96-05,Salamanca,PIC-01,2023-04-08,2023-04-25,2,2,216.57,no
+W-10018,María Navarro Garrido,MARIA.NAVARRO77@EXAMPLE.COM,+34 697 283 792,Salamanca,CAZ-01,2025-08-06,2025-08-28,1,2,100.34,si
+W-10442,Diego Sánchez Hernández,DIEGO.SANCHEZ@EXAMPLE.ORG,+34 678 538 129,Madrid,CAZ-01,2025-05-14,2025-05-31,2,4,310.44,si
+W-10443,Diego Sánchez,DIEGO.SANCHEZX59@EXAMPLE.ORG,678 53 81 29,Madrid,CAZ-01,2024-09-10,2024-10-20,3,2,279.45,si
+W-10455,Rubén Fernández Domínguez,RUBEN.FERNANDEZX@EXAMPLE.ORG,+34 647 196 683,Valladolid,PIC-02,2026-05-14,2026-06-14,2,4,260.89,si
+W-10050,  Diego  Medina Garrido,DIEGO.MEDINA@EXAMPLE.NET,681-12-65-84,Madrid,RIA-01,2024-03-16,2024-03-31,1,2,83.18,si
+W-10301,Nerea Delgado Castro,,630 22 65 49,Segovia,GRE-01,2025-03-17,2025-04-24,3,2,270.33,si
+W-10185,  Iván  García López,IVAN.GARCIA@EXAMPLE.NET,600 52 00 70,Madrid,VER-02,2025-03-14,2025-04-16,2,4,257.10,si
+W-10227,Martín Rodríguez Alonso,MARTIN.RODRIGUEZ55@EXAMPLE.NET,665 70 96 05,Salamanca,PIC-01,2023-07-09,2023-08-14,3,2,299.75,no
+W-10212,Elena Gómez Suárez,Elena.gomez@example.org,0034665501351,Getafe,RIA-02,2025-09-24,2025-10-02,2,2,177.02,no
+W-10129,Noa Vázquez Rodríguez,NOA.VAZQUEZ@EXAMPLE.ORG,611 13 61 79,Segovia,RIA-01,2024-03-15,2024-04-13,2,2,215.01,si
+W-10400,  Sofía  Morales Torres,,622808569,Madrid,RIA-01,2023-09-19,2023-10-11,2,4,293.20,no
+W-10119,Irene Alonso Gil,  irene.alonso83@example.com ,+34 652 136 295,Madrid,GRE-02,2024-08-22,2024-09-20,2,2,204.21,si
+W-10449,  Sara  Suárez Martínez,sara.suarezx64@example.org,627 24 32 98,Salamanca,VER-02,2024-12-24,2025-02-01,2,2,191.41,no
+W-10337,Carla Gómez Gutiérrez,Carla.gomez@example.org,+34 690 047 184,Alcalá de Henares,VER-01,2023-03-06,2023-04-10,3,2,344.63,si
+W-10286,Noa Gómez Blanco,noa.gomez16@example.net,0034674514351,Madrid,RIA-02,2024-08-14,2024-09-23,1,4,128.38,si
+W-10068,Irene Molina Ortega,IRENE.MOLINA20@EXAMPLE.COM,+34 695 183 801,Getafe,CAZ-01,2023-03-10,2023-04-13,1,4,112.41,si
+W-10440,Lucía Domínguez Romero,lucia.dominguez11@example.org,0034659865846,Toledo,PIC-01,2026-05-14,2026-05-26,2,6,320.22,si
+W-10441,Lucía Domínguez Romero,LUCIA.DOMINGUEZX@EXAMPLE.COM,+34 659 865 846,Toledo,PIC-01,2026-01-16,2026-01-31,2,2,187.97,si
+W-10147,Javier Fernández Pérez,javier.fernandez@example.com,664644033,Alcalá de Henares,PIC-02,2024-07-18,2024-08-23,2,4,279.36,si
+W-10118,Leo Romero Blanco,Leo.romero@example.net,0034644796745,Valladolid,GRE-01,2023-12-01,2023-12-18,2,2,206.83,si
+W-10045,Andrea Ramírez Garrido,  andrea.ramirez@example.com ,0034622808864,Madrid,GUA-01,2025-03-24,2025-04-29,1,6,199.70,si
+W-10103,Iván Pérez Blanco,Ivan.perez@example.com,605 78 03 70,Segovia,GUA-02,2024-01-03,2024-02-08,2,6,345.17,si
+W-10043,Valeria Jiménez Núñez,VALERIA.JIMENEZ@EXAMPLE.ORG,610285940,Madrid,CAZ-01,2023-12-02,2024-01-03,2,2,197.10,si
+W-10020,Alba Marín Gutiérrez,alba.marin@example.com,666 28 36 01,Segovia,RIA-02,2025-02-21,2025-04-02,2,4,291.94,si
+W-10393,  María  Medina Martín,Maria.medina5@example.org,0034644081869,Toledo,VER-01,2024-01-02,2024-01-27,3,2,292.22,si
+W-10042,Lucas Fernández Serrano,LUCAS.FERNANDEZ3@EXAMPLE.COM,+34 645 414 659,Madrid,CAZ-01,2024-03-13,2024-04-21,2,2,171.31,si
+W-10456,  Lucas  García Núñez,Lucas.garcia9@example.net,642-30-40-54,Madrid,GUA-03,2023-02-02,2023-03-06,2,6,286.67,si
+W-10309,  Andrea  Marín Ortiz,andrea.marin@example.net,625-75-37-07,Guadalajara,VER-01,2025-06-19,2025-07-26,3,2,312.93,no
+W-10181,  Nerea  Molina Torres,Nerea.molina16@example.com,+34 616 886 561,Guadalajara,GUA-03,2023-10-18,2023-10-28,2,6,384.30,no
+W-10330,Noa Medina Martínez,NOA.MEDINA48@EXAMPLE.NET,+34 636 751 272,Valladolid,GUA-02,2025-03-05,2025-03-19,2,2,166.19,no
+W-10406,Alejandro Molina Ramos,ALEJANDRO.MOLINA@EXAMPLE.NET,605 26 51 70,Alcalá de Henares,GUA-01,2025-04-06,2025-04-16,2,4,248.45,si
+W-10361,Leo Ramos Serrano,LEO.RAMOS17@EXAMPLE.COM,0034620559328,Madrid,CAZ-01,2024-09-22,2024-10-07,1,4,113.42,no
+W-10294,Daniela Iglesias,DANIELA.IGLESIAS49@EXAMPLE.COM,695-74-41-58,Guadalajara,GUA-03,2025-12-01,2025-12-21,2,6,358.06,no
+W-10369,Noa Díaz Marín,noa.diaz@example.org,685-10-02-94,Madrid,RIA-02,2023-09-17,2023-10-11,2,4,249.81,si
+W-10074,Lucía Morales Vázquez,lucia.morales@example.org,673-54-86-43,Getafe,PIC-02,2024-10-30,2024-12-08,2,2,182.77,si
+W-10060,Lucas Ramírez Marín,Lucas.ramirez16@example.org,632792645,Toledo,PIC-01,2024-07-29,2024-08-11,2,6,326.81,no
+W-10230,Rubén Gutiérrez González,Ruben.gutierrez54@example.net,672 05 68 32,Madrid,GRE-02,2024-06-20,2024-06-28,3,2,252.72,no
+W-10041,Lucas Fernández Serrano,  lucas.fernandez3@example.com ,645414659,Madrid,PIC-01,2024-06-18,2024-07-18,2,4,283.93,si
