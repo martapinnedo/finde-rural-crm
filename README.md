@@ -1,71 +1,75 @@
 # Finde Rural · CRM
 
-**Web en vivo:** https://finde-rural-crm.vercel.app · Todos los datos son **inventados**.
+**Live site:** https://finde-rural-crm.vercel.app · All data is **fictional**.
 
-## El negocio y el problema
+## The business and the problem
 
-Finde Rural es una pequeña agencia que organiza escapadas de fin de semana a casas rurales y a la sierra.
-Sus clientes repiten varias veces al año, pero llegan por tres caminos que no se hablan entre sí: **reservas en
-la web**, **reservas por WhatsApp o teléfono** y la **newsletter** de "avísame de nuevas casas". Hoy la misma
-persona puede aparecer tres veces con datos distintos, así que la agencia no sabe cuántos clientes tiene de
-verdad, quiénes son los fieles ni a quién puede escribir legalmente. Sin una única fuente de verdad no puede
-avisar a quien siempre va a la sierra cuando sale una casa nueva allí, ni recuperar a quien hizo una escapada
-y no volvió.
+Finde Rural is a small agency that books weekend getaways to rural cottages in the mountains around central
+Spain. Its customers come back several times a year, but they arrive through three channels that do not talk to
+each other: **web bookings**, **bookings by phone or WhatsApp**, and a **"tell me about new cottages" newsletter**.
+The same person can appear three times with different details, so the agency does not know how many customers it
+really has, who its loyal ones are, or who it is legally allowed to email. Without a single source of truth it
+cannot tell the people who always go to the mountains that a new cottage has opened there, or win back someone
+who took one trip and never returned.
 
-**Lo que resuelve el CRM:** 764 filas de tres sistemas resultan ser **406 personas**. Solo **259** (63,8 %)
-nos han dado permiso para escribirles.
+**What the CRM solves:** 764 rows from three systems turn out to be **406 people**, and only **259** (63.8%)
+have given us permission to email them.
 
-## El modelo en un dibujo
+## The model in one picture
 
 ```
- source_web ─┐                                   ┌─ interaction (reservas, altas, bajas)
- source_telefono ─┼─► contact_source_link ─► CONTACT ─┤
- source_newsletter ┘   (qué fila es quién, y por qué)   └─ review_queue (dudas, no se fusionan)
-                                                    segment (reglas en JSON) ──► lista viva
+ source_web ──────┐                                          ┌─ interaction (bookings, sign-ups, unsubscribes)
+ source_telefono ─┼─► contact_source_link ─► CONTACT (CRM ID) ┤
+ source_newsletter┘   (which row is who, and why)            └─ review_queue (doubts: never auto-merged)
+                                                segment (rules as JSON) ──► live list
 ```
-Detalle completo: [docs/MODELO.md](docs/MODELO.md)
+Full detail: [docs/DATA_MODEL.md](docs/DATA_MODEL.md)
 
-## La regla de identidad en cinco líneas
+## The identity rule in five lines
 
-1. **Email normalizado igual** → misma persona (confianza alta). 616 filas.
-2. **Sin email, móvil normalizado igual** → misma persona (alta). 82 filas.
-3. **Mismo móvil, emails distintos** → se fusiona y se marca (media). 12 fusiones; el ID antiguo apunta al superviviente.
-4. **Mismo nombre y ciudad, nada más en común** → **no se fusiona**, va a revisión manual (baja). 8 filas.
-5. **Nada coincide** → contacto nuevo, y se cuenta. 58 filas.
+1. **Same normalised email** → same person (high confidence). 616 rows.
+2. **No email, same normalised mobile** → same person (high). 82 rows.
+3. **Same mobile, different emails** → merged and flagged (medium). 12 merges; the old ID points at the survivor.
+4. **Same name and city, nothing else in common** → **not merged**, queued for manual review (low). 8 rows.
+5. **Nothing matched** → new contact, and counted. 58 rows.
 
-El ID de cada persona lo genera el CRM. El email o el móvil sirven para encontrar a alguien, nunca como su clave.
+Every person's ID is minted by the CRM. Email and mobile are used to find someone, never as their key.
 
-## Los seis números de calidad
+## The six data quality numbers
 
-| Número | Valor | Sobre |
+| Number | Value | Out of |
 |---|---|---|
-| Contactos con email válido | 352 (86,7 %) | 406 contactos |
-| Contactos con consentimiento | 259 (63,8 %) | 406 contactos |
-| Duplicados encontrados y unidos | 358 (46,9 %) | 764 filas de origen |
-| Filas de origen sin resolver | 66 (8,6 %) | 764 filas (58 sin coincidencia + 8 en revisión) |
-| Sin interacción en 24 meses | 175 (43,1 %) | 406 contactos |
-| Sin ningún canal (ni email ni móvil) | 6 (1,5 %) | 406 contactos |
+| Contacts with a usable email | 352 (86.7%) | 406 contacts |
+| Contacts with consent | 259 (63.8%) | 406 contacts |
+| Duplicates found and merged | 358 (46.9%) | 764 source rows |
+| Source rows left unresolved | 66 (8.6%) | 764 source rows (58 no match + 8 in review) |
+| No interaction in 24 months | 175 (43.1%) | 406 contacts |
+| Reachable on no channel | 6 (1.5%) | 406 contacts |
 
-**Qué debería hacer el negocio:** 175 personas (43 %) llevan dos años sin dar señales. Antes de pagar por
-seguir guardándolas, merece una campaña de reactivación a las que tienen consentimiento y, a las demás, dejarlas.
+**What the business should do:** 175 people (43%) have not done anything in two years. Before paying to keep
+storing them, run the reactivation segment for those with consent, with a hard stop after two emails, and stop
+counting the rest as customers.
 
-## Activación
+## Activation
 
-Dos segmentos y un journey: [docs/ACTIVACION.md](docs/ACTIVACION.md).
+Two segments and one journey trigger: [docs/ACTIVATION_PLAN.md](docs/ACTIVATION_PLAN.md).
 
-## Lo siguiente que construiría
+## What I would build next
 
-- Pantalla para resolver la cola de revisión (aceptar o rechazar la fusión) y para deshacer una fusión.
-- Doble confirmación (double opt-in) del consentimiento y re-permiso a los consentimientos antiguos.
-- Capturar el email en las reservas por teléfono (identity capture), que hoy son la fuente sin email.
+- A screen to resolve the review queue (accept or reject a merge) and to undo a merge.
+- Double opt-in for consent, and a re-permission campaign for old consents.
+- Capture the email on phone bookings (identity capture): today that is the source with no email at all.
 
-## Cómo está hecho
+## How it is built
 
-Next.js + Tailwind en Vercel, base de datos Postgres en Supabase. Todo el SQL está en `supabase/`, los datos en
-`data/` (con la lista exacta de defectos inyectados en `data/DEFECTOS.md`) y los scripts que los generan en
-`scripts/`. Uso de IA declarado en [docs/AI_LOG.md](docs/AI_LOG.md).
+Next.js + Tailwind on Vercel, Postgres on Supabase. All SQL is in `supabase/`, the data in `data/` (with the exact
+list of injected defects in `data/DEFECTOS.md`) and the scripts that generate it in `scripts/`. AI use is declared
+in [docs/AI_LOG.md](docs/AI_LOG.md).
 
-### Reproducirlo
-1. En Supabase → SQL Editor, ejecutar `supabase/00_setup_completo.sql` (o 01, 02 y 03 por orden y luego `select run_identity_resolution();`).
-2. Variables de entorno: `NEXT_PUBLIC_SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY` (solo se usa en el servidor).
+### Reproduce it
+1. In Supabase → SQL Editor, run `supabase/00_setup_completo.sql` (or 01, 02, 03 in order, then `select run_identity_resolution();`).
+2. Environment variables: `NEXT_PUBLIC_SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` (server-side only).
 3. `npm install && npm run dev`.
+
+> Note: the business data and some database column names are in Spanish because the business is in Spain
+> (e.g. `reserva` = booking, `zona` = area, `consentimiento` = consent).

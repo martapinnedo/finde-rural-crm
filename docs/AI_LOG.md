@@ -1,23 +1,22 @@
 # AI log
 
-**Herramienta usada:** Claude (Anthropic), como asistente de programación y de redacción.
-**Para qué:** generar los datos sintéticos, escribir el SQL y las pantallas, y redactar la primera versión de la documentación.
-**Lo que decidí yo:** el negocio, qué es un cliente (quien reserva, no los acompañantes), las tres fuentes y las reglas de la pasada 4 y del consentimiento.
+**Tool used:** Claude (Anthropic), as a coding and writing assistant.
+**What for:** generating the synthetic data, writing the SQL and the screens, and drafting the documentation.
+**What I decided:** the business, what a customer is (whoever books, not the other guests), the three sources, the pass-4 rule and the consent rule.
 
-## 1. Lo que pedí y salió bien a la primera
-- El generador de datos con defectos a propósito y la lista exacta de defectos (`data/DEFECTOS.md`).
-- Las funciones de normalización en SQL, que devuelven nulo en vez de adivinar.
-- Las pantallas de contactos y de calidad.
+## 1. What I asked for and got straight away
+- The data generator with deliberate defects and the exact list of defects (`data/DEFECTOS.md`).
+- The normalisation functions in SQL, which return null instead of guessing.
+- The contacts and data quality screens.
 
-## 2. Lo que hizo mal con total seguridad y cómo lo detecté
-_(Rellénalo con tus palabras. Ejemplos reales de esta construcción que puedes usar:)_
-- **La journey no tenía a nadie.** La plantilla "primera escapada, sin segunda" se hizo con una ventana de 3 meses y daba **0 personas**. La IA la presentó como lista para usar. Al mirar el recuento en pantalla vi que estaba vacía: casi todos los que reservan una sola vez lo hacen por teléfono y no tienen consentimiento. Lo cambiamos a 12 meses (7 personas) y lo convertí en un hallazgo.
-- **La versión nueva de Next.js** venía con una opción (`cacheComponents`) que rompía todas las páginas con un error 500. El código generado seguía el estilo de versiones anteriores. Se vio al abrir la app en local, y se desactivó la opción.
-- **"Funciona en local" no era "funciona publicado".** La web publicada en Vercel daba "This page couldn't load" en Calidad de datos, aunque los datos estaban en Supabase (406 contactos). La IA había dado por hecho que las tablas se pueden leer por la API, pero en los proyectos nuevos de Supabase no tienen permisos por defecto. Lo detecté abriendo la web publicada y lo arreglamos con `grant` a `service_role` (ahora está en `01_schema.sql`).
-- **Los recuentos había que comprobarlos**: no di por bueno el "406 contactos" hasta compararlo con la verdad de referencia (398 personas reales + 8 en revisión que no se fusionan a propósito).
+## 2. What it got confidently wrong, and how I noticed
+- **"Works locally" was not "works when published".** On the live Vercel site, the Data quality page showed "This page couldn't load", even though the data was in Supabase (406 contacts). The AI had assumed the tables could be read through the API, but in new Supabase projects they have no permissions by default. I caught it by opening the published site, and we fixed it with a `grant` to `service_role` (now in `01_schema.sql`).
+- **The journey had nobody in it.** The "first trip, no second" template was built with a 3-month window and returned **0 people**. The AI presented it as ready to use. Looking at the count on screen I saw it was empty: almost everyone who books only once does it by phone and has no consent. We widened it to 12 months (7 people) and I turned it into a finding.
+- **The new Next.js version** came with an option (`cacheComponents`) that broke every page with a 500 error. The generated code followed older conventions. It showed up when opening the app locally, and the option was switched off.
+- **The counts had to be checked**: I did not accept "406 contacts" until I compared it with the ground truth (398 real people + 8 kept apart on purpose by pass 4).
 
-## 3. Lo que escribí o arreglé yo
-_(Rellénalo: por ejemplo, el párrafo del negocio, los textos de los segmentos, qué campos salen en la exportación y por qué.)_
+## 3. What I wrote or fixed myself
+_(Write this in your own words: for example the business paragraph, the segment texts, which fields go into the export and why.)_
 
-## 4. Algo que ahora entiendo y antes no
-_(Rellénalo. Ejemplo: por qué el email no puede ser el identificador, o por qué fusionar por nombre destruye datos.)_
+## 4. One thing I now understand that I did not before
+_(Write this in your own words. Example: why the email cannot be the identifier, or why merging on names destroys data.)_
