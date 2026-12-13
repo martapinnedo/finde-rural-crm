@@ -27,8 +27,8 @@ const TEMPLATES: { name: string; description: string; criteria: Criteria }[] = [
   },
   {
     name: "Journey: primera escapada, sin segunda",
-    description: "Audiencia del trigger de bienvenida: exactamente 1 reserva, hecha en los últimos 3 meses.",
-    criteria: { min_reservas: 1, max_reservas: 1, reserva_en_ultimos_meses: 3 },
+    description: "Audiencia del trigger de bienvenida: exactamente 1 reserva, hecha en los últimos 12 meses.",
+    criteria: { min_reservas: 1, max_reservas: 1, reserva_en_ultimos_meses: 12 },
   },
 ];
 
