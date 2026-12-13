@@ -154,3 +154,11 @@ alter table review_queue         enable row level security;
 alter table interaction          enable row level security;
 alter table segment              enable row level security;
 alter table resolution_run       enable row level security;
+
+-- Permisos para la app (en proyectos nuevos de Supabase las tablas no se exponen solas)
+grant usage on schema public to service_role;
+grant all on all tables in schema public to service_role;
+grant all on all sequences in schema public to service_role;
+alter default privileges in schema public grant all on tables to service_role;
+alter default privileges in schema public grant all on sequences to service_role;
+alter default privileges in schema public grant execute on functions to service_role;

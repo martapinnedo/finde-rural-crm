@@ -154,6 +154,14 @@ alter table review_queue         enable row level security;
 alter table interaction          enable row level security;
 alter table segment              enable row level security;
 alter table resolution_run       enable row level security;
+
+-- Permisos para la app (en proyectos nuevos de Supabase las tablas no se exponen solas)
+grant usage on schema public to service_role;
+grant all on all tables in schema public to service_role;
+grant all on all sequences in schema public to service_role;
+alter default privileges in schema public grant all on tables to service_role;
+alter default privileges in schema public grant all on sequences to service_role;
+alter default privileges in schema public grant execute on functions to service_role;
 -- =====================================================================
 -- Finde Rural · Carga de datos (generado por scripts/build_seed_sql.py)
 -- Las filas se cargan EXACTAMENTE como estan en los CSV de /data.
@@ -1388,5 +1396,8 @@ select
   (select count(*) from contact_source_link where match_pass = 5) as filas_sin_resolver,
   (select count(*) from contact_profile where ultima_interaccion is null or ultima_interaccion < current_date - interval '24 months') as sin_interaccion_24m,
   (select count(*) from contact where merged_into is null and email_norm is null and phone_norm is null) as sin_ningun_canal;
+
+grant execute on all functions in schema public to service_role;
+grant select on all tables in schema public to service_role;
 
 select run_identity_resolution();

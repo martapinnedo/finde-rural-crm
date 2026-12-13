@@ -438,3 +438,6 @@ select
   (select count(*) from contact_source_link where match_pass = 5) as filas_sin_resolver,
   (select count(*) from contact_profile where ultima_interaccion is null or ultima_interaccion < current_date - interval '24 months') as sin_interaccion_24m,
   (select count(*) from contact where merged_into is null and email_norm is null and phone_norm is null) as sin_ningun_canal;
+
+grant execute on all functions in schema public to service_role;
+grant select on all tables in schema public to service_role;
