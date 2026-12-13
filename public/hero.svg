@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration: sunset over mountain ridges with a rural stone cottage and pine trees">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f2f3a"/>
+      <stop offset="0.45" stop-color="#6b5a6e"/>
+      <stop offset="0.75" stop-color="#d98f6b"/>
+      <stop offset="1" stop-color="#f2c98f"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff3d6"/>
+      <stop offset="0.6" stop-color="#f6d08f"/>
+      <stop offset="1" stop-color="#f6d08f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="r1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6f7d"/><stop offset="1" stop-color="#a48478"/></linearGradient>
+    <linearGradient id="r2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d5a6a"/><stop offset="1" stop-color="#6f6670"/></linearGradient>
+    <linearGradient id="r3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d4c4a"/><stop offset="1" stop-color="#34433f"/></linearGradient>
+    <linearGradient id="r4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3d33"/><stop offset="1" stop-color="#1f3029"/></linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f4a3a"/><stop offset="1" stop-color="#1a2a21"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd98a" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c98f" stop-opacity="0"/><stop offset="1" stop-color="#f2c98f" stop-opacity="0.35"/></linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- stars -->
+  <g fill="#fff" opacity="0.7">
+    <circle cx="80" cy="60" r="1.2"/><circle cx="160" cy="110" r="0.9"/><circle cx="250" cy="45" r="1.1"/>
+    <circle cx="420" cy="80" r="0.8"/><circle cx="560" cy="40" r="1.2"/><circle cx="690" cy="95" r="0.9"/>
+    <circle cx="740" cy="30" r="1"/><circle cx="340" cy="130" r="0.7"/>
+  </g>
+  <!-- sun -->
+  <circle cx="540" cy="300" r="130" fill="url(#sun)"/>
+  <circle cx="540" cy="300" r="46" fill="#fbe2b0"/>
+
+  <!-- far ridges -->
+  <path d="M0 330 L90 270 L160 300 L250 220 L330 290 L410 250 L470 285 L560 215 L650 280 L720 245 L800 280 L800 600 L0 600 Z" fill="url(#r1)"/>
+  <rect y="300" width="800" height="90" fill="url(#mist)"/>
+  <path d="M0 380 L70 335 L150 370 L240 300 L330 360 L420 320 L520 375 L600 330 L700 370 L800 325 L800 600 L0 600 Z" fill="url(#r2)"/>
+  <path d="M0 430 L120 370 L210 410 L300 360 L380 410 L470 380 L560 425 L660 385 L800 420 L800 600 L0 600 Z" fill="url(#r3)"/>
+  <!-- snow caps on far peaks -->
+  <path d="M250 220 L232 238 L244 236 L252 244 L262 233 L270 238 Z" fill="#f4e6dc" opacity="0.85"/>
+  <path d="M560 215 L542 232 L553 231 L562 238 L571 229 L580 233 Z" fill="#f4e6dc" opacity="0.85"/>
+
+  <!-- near hill -->
+  <path d="M0 480 Q150 430 300 455 T560 440 T800 470 L800 600 L0 600 Z" fill="url(#r4)"/>
+  <path d="M0 530 Q200 490 420 510 T800 505 L800 600 L0 600 Z" fill="url(#meadow)"/>
+
+  <!-- pine trees (back) -->
+  <g fill="#1d2e25">
+    <path d="M90 470 l14 -52 l14 52 z"/><path d="M84 480 l20 -40 l20 40 z"/>
+    <path d="M130 465 l11 -40 l11 40 z"/>
+    <path d="M640 455 l12 -46 l12 46 z"/><path d="M634 465 l18 -36 l18 36 z"/>
+    <path d="M680 462 l10 -36 l10 36 z"/>
+  </g>
+
+  <!-- cottage -->
+  <g transform="translate(360 418)">
+    <ellipse cx="60" cy="88" rx="95" ry="10" fill="#14211a" opacity="0.6"/>
+    <circle cx="60" cy="55" r="70" fill="url(#glow)" opacity="0.55"/>
+    <!-- chimney + smoke -->
+    <rect x="88" y="6" width="12" height="26" fill="#4a3b33"/>
+    <path d="M94 4 C 86 -8, 104 -16, 96 -28 C 90 -38, 106 -46, 100 -58" stroke="#e9d6c4" stroke-width="3" fill="none" opacity="0.45" stroke-linecap="round"/>
+    <!-- roof -->
+    <path d="M-6 38 L60 -4 L126 38 Z" fill="#7a3f2c"/>
+    <path d="M-6 38 L60 -4 L126 38" fill="none" stroke="#5c2e20" stroke-width="3"/>
+    <!-- walls (stone) -->
+    <rect x="4" y="36" width="112" height="52" fill="#b9a68f"/>
+    <g fill="#a3907a" opacity="0.8">
+      <rect x="10" y="44" width="14" height="7" rx="2"/><rect x="30" y="70" width="16" height="7" rx="2"/>
+      <rect x="92" y="46" width="14" height="7" rx="2"/><rect x="96" y="74" width="12" height="6" rx="2"/>
+      <rect x="14" y="76" width="10" height="6" rx="2"/>
+    </g>
+    <!-- door -->
+    <path d="M52 88 L52 60 Q60 52 68 60 L68 88 Z" fill="#4a2f22"/>
+    <circle cx="64" cy="75" r="1.4" fill="#e8c27a"/>
+    <!-- lit windows -->
+    <rect x="20" y="52" width="20" height="16" rx="2" fill="#ffd98a"/>
+    <rect x="80" y="52" width="20" height="16" rx="2" fill="#ffd98a"/>
+    <path d="M30 52 V68 M20 60 H40 M90 52 V68 M80 60 H100" stroke="#7a5a3a" stroke-width="1.6"/>
+  </g>
+
+  <!-- pine trees (front) -->
+  <g fill="#14211a">
+    <path d="M250 540 l20 -88 l20 88 z"/><path d="M242 552 l28 -64 l28 64 z"/><rect x="267" y="550" width="6" height="14"/>
+    <path d="M300 545 l14 -60 l14 60 z"/><path d="M294 552 l20 -42 l20 42 z"/>
+    <path d="M540 548 l18 -78 l18 78 z"/><path d="M533 558 l25 -56 l25 56 z"/><rect x="555" y="556" width="6" height="12"/>
+    <path d="M30 560 l22 -100 l22 100 z"/><path d="M20 572 l32 -72 l32 72 z"/>
+    <path d="M730 565 l20 -92 l20 92 z"/><path d="M722 575 l28 -66 l28 66 z"/>
+  </g>
+
+  <!-- path to the door -->
+  <path d="M420 600 C 425 560, 410 530, 420 506" stroke="#3b5446" stroke-width="16" fill="none" stroke-linecap="round" opacity="0.7"/>
+</svg>
