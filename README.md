@@ -23,7 +23,7 @@ have given us permission to email them.
  source_newsletter┘   (which row is who, and why)            └─ review_queue (doubts: never auto-merged)
                                                 segment (rules as JSON) ──► live list
 ```
-Full detail: [docs/DATA_MODEL.md](docs/DATA_MODEL.md)
+Full detail: [docs/DATA_MODEL.md](docs/DATA_MODEL.md), and visually on the live site under **Data model**.
 
 ## The identity rule in five lines
 
@@ -63,7 +63,7 @@ Two segments and one journey trigger: [docs/ACTIVATION_PLAN.md](docs/ACTIVATION_
 ## How it is built
 
 Next.js + Tailwind on Vercel, Postgres on Supabase. All SQL is in `supabase/`, the data in `data/` (with the exact
-list of injected defects in `data/DEFECTOS.md`) and the scripts that generate it in `scripts/`. AI use is declared
+list of injected defects in `data/DEFECTS.md`) and the scripts that generate it in `scripts/`. AI use is declared
 in [docs/AI_LOG.md](docs/AI_LOG.md).
 
 ### Reproduce it

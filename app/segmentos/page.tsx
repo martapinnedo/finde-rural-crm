@@ -17,7 +17,7 @@ export default async function Segments({ searchParams }: { searchParams: Promise
 
   return (
     <div>
-      <PageHeader title="Segments">
+      <PageHeader eyebrow="Activation" title="Segments">
         A segment is a <b>rule</b> that returns a live list, not a frozen file. Saving it stores the rule; reopening it
         runs it again, so if new bookings have come in, the count changes. People <b>without consent never appear</b>:
         that filter lives in the database and cannot be switched off.
@@ -32,7 +32,7 @@ export default async function Segments({ searchParams }: { searchParams: Promise
           {!saved?.length && <p className="text-sm text-stone-500">None yet. Pick a template and save it.</p>}
           <ul className="space-y-2 text-sm">
             {saved?.map((s) => (
-              <li key={s.segment_id} className={`rounded-xl border p-3 shadow-sm ${String(s.segment_id) === id ? "border-emerald-600 bg-emerald-50" : "border-stone-200 bg-white"}`}>
+              <li key={s.segment_id} className={`rounded-xl border p-3 ${String(s.segment_id) === id ? "border-emerald-600 bg-emerald-50" : "border-stone-200 bg-white"}`}>
                 <Link href={`/segmentos?id=${s.segment_id}`} className="font-medium text-emerald-800 hover:underline">{s.name}</Link>
                 <div className="text-xs text-stone-500">Saved {date(s.created_at)}</div>
                 <code className="mt-1 block break-all text-[11px] text-stone-500">{JSON.stringify(s.criteria)}</code>

@@ -23,7 +23,7 @@ export default async function IdentityRule() {
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Identity rule">
+      <PageHeader eyebrow="Single source of truth" title="Identity rule">
         Every person gets a <b>CRM ID</b> (#1, #2…) minted the first time they appear, and it never changes. Email and
         mobile are used to <i>find</i> someone, never as their identifier: people change email, share the family
         address, or book by phone without giving one.

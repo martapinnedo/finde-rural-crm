@@ -33,7 +33,7 @@ const TEMPLATES: { name: string; description: string; criteria: Criteria }[] = [
   },
 ];
 
-const input = "mt-1 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-emerald-600 focus:outline-none";
+const input = "mt-1 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm focus:border-emerald-600 focus:outline-none";
 
 export default function SegmentBuilder({ zonas, initial, initialName, initialDescription }: { zonas: string[]; initial: Criteria; initialName: string; initialDescription: string }) {
   const [c, setC] = useState<Criteria>(initial);
@@ -63,12 +63,12 @@ export default function SegmentBuilder({ zonas, initial, initialName, initialDes
         <div className="flex flex-wrap gap-2">
           {TEMPLATES.map((t) => (
             <button key={t.name} type="button" onClick={() => { setC(t.criteria); setName(t.name); setDescription(t.description); }}
-              className="rounded-full border border-emerald-700/40 bg-white px-3 py-1.5 text-xs font-medium text-emerald-800 shadow-sm hover:bg-emerald-50">{t.name}</button>
+              className="rounded-full border border-emerald-700/40 bg-white px-3 py-1.5 text-xs font-medium text-emerald-800 hover:bg-emerald-50">{t.name}</button>
           ))}
         </div>
       </div>
 
-      <div className="grid gap-4 rounded-xl border border-stone-200 bg-white p-5 shadow-sm sm:grid-cols-2">
+      <div className="grid gap-4 rounded-2xl border border-stone-200/80 bg-white p-5 sm:grid-cols-2">
         <fieldset className="sm:col-span-2">
           <legend className="text-sm font-medium">Lifecycle stage</legend>
           <div className="mt-2 flex flex-wrap gap-2 text-sm">
@@ -112,10 +112,10 @@ export default function SegmentBuilder({ zonas, initial, initialName, initialDes
         </div>
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl bg-emerald-800 p-5 text-white shadow-sm">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-emerald-900 p-6 text-white">
         <div>
           <div className="text-sm text-emerald-100">People in this segment right now</div>
-          <div className="text-5xl font-semibold tabular-nums">{result ? result.count : "…"}</div>
+          <div className="font-display text-6xl font-medium tabular-nums">{result ? result.count : "…"}</div>
         </div>
         <div className="max-w-md text-right">
           {pending && <div className="text-xs text-emerald-200">recounting…</div>}
@@ -124,7 +124,7 @@ export default function SegmentBuilder({ zonas, initial, initialName, initialDes
       </div>
 
       {result && result.sample.length > 0 && (
-        <div className="overflow-x-auto rounded-xl border border-stone-200 bg-white shadow-sm">
+        <div className="overflow-x-auto rounded-2xl border border-stone-200/80 bg-white">
           <table className="w-full text-sm">
             <thead className="border-b border-stone-200 bg-stone-50 text-left text-xs uppercase tracking-wide text-stone-500"><tr><th className="px-4 py-2">ID</th><th className="px-4">Name</th><th className="px-4">Stage</th><th className="px-4">Favourite area</th><th className="px-4 text-right">Bookings</th><th className="px-4 text-right">Spend</th></tr></thead>
             <tbody className="divide-y divide-stone-100">
@@ -141,10 +141,10 @@ export default function SegmentBuilder({ zonas, initial, initialName, initialDes
         </div>
       )}
 
-      <form action={saveSegment} className="grid gap-3 rounded-xl border border-stone-200 bg-white p-5 shadow-sm sm:grid-cols-[1fr_auto]">
+      <form action={saveSegment} className="grid gap-3 rounded-2xl border border-stone-200/80 bg-white p-5 sm:grid-cols-[1fr_auto]">
         <input type="hidden" name="criteria" value={clean} />
         <input name="name" required value={name} onChange={(e) => setName(e.target.value)} placeholder="Segment name" className={input + " mt-0"} />
-        <button className="rounded-lg bg-emerald-700 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-emerald-800">Save rule</button>
+        <button className="rounded-lg bg-emerald-700 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-800">Save rule</button>
         <textarea name="description" value={description} onChange={(e) => setDescription(e.target.value)} placeholder="What it is for" className={input + " mt-0 sm:col-span-2"} />
         <a href={`/segmentos/export?${new URLSearchParams({ criteria: clean, name: name || "segment" })}`}
           className="inline-flex w-fit items-center gap-2 rounded-lg border border-stone-300 px-4 py-2 text-sm font-medium hover:bg-stone-50 sm:col-span-2">

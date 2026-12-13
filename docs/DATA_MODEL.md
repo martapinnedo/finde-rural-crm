@@ -51,7 +51,7 @@ none at all. The email is an **attribute used to find** someone, not their name.
 | 5 | Nothing matched | — | New contact (one per mobile, or one per row if none) | 58 rows → 46 contacts |
 
 **Of 764 source rows: 616 resolved on email, 82 on mobile, 12 merges flagged, 8 queued for review and 58 matched
-nothing → 406 distinct people.** This matches the ground truth in `data/DEFECTOS.md` (398 real people + 8 that we
+nothing → 406 distinct people.** This matches the ground truth in `data/DEFECTS.md` (398 real people + 8 that we
 deliberately keep apart = 406).
 
 The routine is **idempotent**: running it again creates nothing (each pass only looks at rows without a link).
@@ -68,3 +68,9 @@ booking more than 18 months ago).
 The **latest event wins**: a "yes" on the web form or a newsletter sign-up grants it; an unsubscribe removes it.
 No written consent is collected by phone, so phone bookings do not count. Without a usable email there is no
 email consent. The filter lives inside the SQL function `segment_members`: no segment and no export can skip it.
+
+## Reachability (which channel we may use)
+
+- **Email:** only if the contact has a usable email **and** email consent. This is the only marketing channel.
+- **Mobile:** known for many contacts, but no marketing consent is collected by phone, so it is used for service messages only (booking confirmations), never for campaigns.
+- Contacts with neither a usable email nor a usable mobile (6 today) cannot be reached at all.

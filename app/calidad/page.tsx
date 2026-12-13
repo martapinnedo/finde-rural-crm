@@ -22,16 +22,16 @@ export default async function DataQuality() {
 
   return (
     <div>
-      <PageHeader title="Data quality">
+      <PageHeader eyebrow="Evidence" title="Data quality">
         Six numbers computed live from the database (view <code className="rounded bg-stone-100 px-1">data_quality</code> in{" "}
         <code className="rounded bg-stone-100 px-1">supabase/03_identity.sql</code>). Each one comes with its denominator.
       </PageHeader>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {items.map(([t, n, d, of, why]) => (
-          <div key={t} className="rounded-xl border border-stone-200 bg-white p-5 shadow-sm">
+          <div key={t} className="rounded-2xl border border-stone-200/80 bg-white p-5">
             <div className="text-sm font-medium text-stone-600">{t}</div>
             <div className="mt-2 flex items-baseline gap-2">
-              <span className="text-4xl font-semibold tabular-nums">{n}</span>
+              <span className="font-display text-5xl font-medium tabular-nums">{n}</span>
               <span className="text-lg font-medium text-emerald-700">{pct(n, d)}</span>
             </div>
             <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-stone-100">

@@ -60,24 +60,39 @@ export default async function ContactPage({ params }: { params: Promise<{ id: st
     <div className="space-y-6">
       <Link href="/contactos" className="text-sm text-emerald-700 hover:underline">← All contacts</Link>
       <div className="flex flex-wrap items-center gap-3">
-        <h1 className="text-3xl font-semibold tracking-tight">{contact.nombre ?? "No name"}</h1>
+        <h1 className="text-4xl">{contact.nombre ?? "No name"}</h1>
         <span className="rounded-md bg-stone-900 px-2 py-1 font-mono text-xs text-white">CRM ID #{id}</span>
         <StageBadge stage={contact.lifecycle_stage} />
         <ConsentBadge ok={contact.consent_email} />
       </div>
 
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="grid min-w-0 gap-4 md:grid-cols-2">
         <Card title="Who they are">
-          <dl className="grid grid-cols-[9rem_1fr] gap-y-2 text-sm">
+          <dl className="grid grid-cols-[7rem_minmax(0,1fr)] gap-x-3 gap-y-2 text-sm sm:grid-cols-[9rem_minmax(0,1fr)] [&_dd]:break-words">
             <dt className="text-stone-500">Email</dt><dd>{contact.email_norm ?? "—"}</dd>
             <dt className="text-stone-500">Mobile</dt><dd className="tabular-nums">{contact.phone_norm ?? "—"}</dd>
             <dt className="text-stone-500">City</dt><dd>{contact.ciudad ?? "—"}</dd>
             <dt className="text-stone-500">Consent</dt>
             <dd>{contact.consent_email ? `Yes, since ${date(contact.consent_date)} (${sourceLabel[contact.consent_source] ?? contact.consent_source})` : contact.consent_source ? `No: unsubscribed on ${date(contact.consent_date)}` : "Never given"}</dd>
           </dl>
+          <div className="mt-5 border-t border-stone-100 pt-4">
+            <div className="mb-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-stone-500">Reachability</div>
+            <ul className="space-y-1.5 text-sm">
+              <li className="flex items-center gap-2">
+                <span className={`h-2 w-2 rounded-full ${contact.email_norm && contact.consent_email ? "bg-emerald-600" : "bg-stone-300"}`} />
+                <b className="w-16 shrink-0">Email</b>
+                <span className="text-stone-600">{!contact.email_norm ? "no usable email" : contact.consent_email ? "allowed: can enter audiences" : "known, but no consent: never in an audience"}</span>
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="h-2 w-2 shrink-0 rounded-full bg-stone-300" />
+                <b className="w-16 shrink-0">Mobile</b>
+                <span className="text-stone-600">{contact.phone_norm ? "known, service messages only: no marketing consent is collected by phone" : "no usable mobile"}</span>
+              </li>
+            </ul>
+          </div>
         </Card>
         <Card title={<>Derived attributes <span className="normal-case tracking-normal font-normal text-stone-400">· computed, never typed in</span></>}>
-          <dl className="grid grid-cols-[9rem_1fr] gap-y-2 text-sm">
+          <dl className="grid grid-cols-[7rem_minmax(0,1fr)] gap-x-3 gap-y-2 text-sm sm:grid-cols-[9rem_minmax(0,1fr)] [&_dd]:break-words">
             {facts.map(([k, v]) => (<Fragment key={k}><dt className="text-stone-500">{k}</dt><dd className="tabular-nums">{v}</dd></Fragment>))}
           </dl>
         </Card>

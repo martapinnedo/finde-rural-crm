@@ -23,14 +23,14 @@ export default async function Contacts({ searchParams }: { searchParams: Promise
   return (
     <div>
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <PageHeader title="Contacts">{count} people. Merged records are hidden here; their old IDs still redirect to the survivor.</PageHeader>
+        <PageHeader eyebrow="Golden records" title="Contacts">{count} people. Merged records are hidden here; their old IDs still redirect to the survivor.</PageHeader>
         <form className="mb-6 flex gap-2">
           <input name="q" defaultValue={q} placeholder="Search name, email, mobile or city"
-            className="w-72 rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm shadow-sm focus:border-emerald-600 focus:outline-none" />
-          <button className="rounded-lg bg-emerald-700 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-emerald-800">Search</button>
+            className="w-72 rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm focus:border-emerald-600 focus:outline-none" />
+          <button className="rounded-lg bg-emerald-700 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-800">Search</button>
         </form>
       </div>
-      <div className="overflow-x-auto rounded-xl border border-stone-200 bg-white shadow-sm">
+      <div className="overflow-x-auto rounded-2xl border border-stone-200/80 bg-white">
         <table className="w-full text-sm">
           <thead className="border-b border-stone-200 bg-stone-50 text-left text-xs uppercase tracking-wide text-stone-500">
             <tr>

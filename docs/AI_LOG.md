@@ -5,7 +5,7 @@
 **What I decided:** the business, what a customer is (whoever books, not the other guests), the three sources, the pass-4 rule and the consent rule.
 
 ## 1. What I asked for and got straight away
-- The data generator with deliberate defects and the exact list of defects (`data/DEFECTOS.md`).
+- The data generator with deliberate defects and the exact list of defects (`data/DEFECTS.md`).
 - The normalisation functions in SQL, which return null instead of guessing.
 - The contacts and data quality screens.
 
