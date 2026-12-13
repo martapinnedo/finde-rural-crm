@@ -13,6 +13,7 @@
 _(Rellénalo con tus palabras. Ejemplos reales de esta construcción que puedes usar:)_
 - **La journey no tenía a nadie.** La plantilla "primera escapada, sin segunda" se hizo con una ventana de 3 meses y daba **0 personas**. La IA la presentó como lista para usar. Al mirar el recuento en pantalla vi que estaba vacía: casi todos los que reservan una sola vez lo hacen por teléfono y no tienen consentimiento. Lo cambiamos a 12 meses (7 personas) y lo convertí en un hallazgo.
 - **La versión nueva de Next.js** venía con una opción (`cacheComponents`) que rompía todas las páginas con un error 500. El código generado seguía el estilo de versiones anteriores. Se vio al abrir la app en local, y se desactivó la opción.
+- **"Funciona en local" no era "funciona publicado".** La web publicada en Vercel daba "This page couldn't load" en Calidad de datos, aunque los datos estaban en Supabase (406 contactos). La IA había dado por hecho que las tablas se pueden leer por la API, pero en los proyectos nuevos de Supabase no tienen permisos por defecto. Lo detecté abriendo la web publicada y lo arreglamos con `grant` a `service_role` (ahora está en `01_schema.sql`).
 - **Los recuentos había que comprobarlos**: no di por bueno el "406 contactos" hasta compararlo con la verdad de referencia (398 personas reales + 8 en revisión que no se fusionan a propósito).
 
 ## 3. Lo que escribí o arreglé yo

@@ -1,6 +1,6 @@
 # Finde Rural · CRM
 
-**Web en vivo:** _(pon aquí la URL de Vercel)_ · Todos los datos son **inventados**.
+**Web en vivo:** https://finde-rural-crm.vercel.app · Todos los datos son **inventados**.
 
 ## El negocio y el problema
 
